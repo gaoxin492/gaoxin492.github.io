@@ -2,11 +2,26 @@
 
 ## Stable research identity
 
-- Homepage Research Statement 应该相对稳定。当前研究主线是 **Beyond Natural Language Reasoning**；不要因为短期对某种技术产生兴趣，就反复改写研究身份。
-- 核心动机是构建更智能的模型，回答模型如何获得可泛化推理能力这一根本问题。Reusable、compositional、transferable reasoning 是通向更广泛智能的目标，而不是为创新而创新，也不是押注某种语言模型架构最终胜出。
+- Homepage Research Statement 应该相对稳定。当前定位分两层：
+  - **领域**：reasoning and post-training for language and multimodal models。不要把 focus 写成 code generation，那样太窄。
+  - **当前兴趣**：reasoning beyond natural language，分显式和隐式两侧来写，不写成并列的独立课题。
+    - 显式、symbolic 一侧：code generation。模型写程序，执行或渲染的结果提供可验证的学习信号。
+    - 隐式、latent 一侧：LLM 和 VLM 的内部表征，包括几何结构、可验证性和对 3D 世界的建模；以及 looped models，沿模型深度迭代地扩展计算来做 latent reasoning。
+  - 这一段文字由用户本人在 2026-12-07 润色定稿。之后只在用户要求时修改，不要顺手改写措辞。当前兴趣可以随研究进展更新，不算改动主线。
+  - Agent 是合作方向，目前不写进自我介绍，只在论文分组里体现。
+- 早期的视觉工作（tokenizer、latent representation、diffusion）是背景，放在论文区最后一组。
+- 核心动机仍是构建更智能的模型，回答模型如何获得可泛化推理和行动能力。不要因为短期对某种技术产生兴趣，就反复改写研究身份，也不押注某种架构最终胜出。
 - 兴趣可以发散，但研究主线必须收敛。自己主导的一作工作应推进同一条清晰主线；合作工作可以探索其他有价值的方向。
 - 每篇论文的具体研究问题可以随着实验发现不断演化。主线稳定不等于提前固定未来论文的题目、方法或结论。
-- 不要把该主线缩窄为 symbolic reasoning 或某一种 latent representation。它同时关注承载推理的表示，以及组织推理的计算结构；连续、离散、视觉、循环和迭代形式可以结合。
+- 身份陈述里的关键词必须有论文支撑。Agent 目前只有合作工作，等有一作工作后再提升表述。
+
+## Selected Publications
+
+- 主页不等于 Google Scholar。Selected Publications 只放能串起主线的工作，完整列表指向 Google Scholar。
+- 按主题分组，目前四组，顺序固定：LLM/MLLM Reasoning and Post-Training、Multimodal Representation and Generation、Benchmarks and Evaluation、Agents with Grounded Feedback。第一组的名字要保持宽泛，不要缩窄成 code generation。新论文先判断属于哪一组，放不进去的默认不上主页。
+- 每篇使用紧凑条目：左侧一张小缩略图，右侧是会议徽章、标题、作者、一句话贡献、链接。不放大图和标签。新论文的配图放在 images 下按日期和名称建的文件夹里，宽度控制在 1000px 以内。一作和共一用左侧色条标记，组内排在最前面；其余默认按本人的作者位次排序，位次越靠前越靠上。用户手动指定过的顺序优先，不要自动改回。
+- 代表作（目前只有 AesCode）可以在条目下方加一排生成结果图作为 Featured 条目，全页最多一到两篇，其余保持紧凑。不放视频。
+- 配色沿用主页的粉蓝渐变，这是个人风格。徽章、色条等强调元素用 $pastel-blue 到 $pastel-pink 的渐变，不引入其他主色。
 - 新论文可以如实展示，不必强行把所有过去或合作工作包装成同一研究故事。
 
 ## Workflow for future homepage edits
@@ -15,8 +30,8 @@
 - 若请求会显著改变研究主线，先指出变化并与用户确认；不要把新方法或短期兴趣自动提升为新的并列研究方向。
 - 一般论文、链接和版式更新不应顺带重写 Research Statement。
 - 论文标题、作者顺序、会议及 highlight 等信息应核对官方论文或项目资料；不虚构录用状态。
-- 卡片标题使用完整的 and / or，不使用 &。修改卡片样式后检查桌面和手机布局，以及主题自带的标题伪元素是否重叠。
+- 自我介绍下方只放一行关键词标签，不用带说明文字的方向卡片，避免和介绍重复。标题和分组名使用完整的 and / or，不使用 &。修改样式后检查桌面和手机布局，以及主题自带的标题伪元素是否重叠。
 - 文案使用自然、直接的句子，避免频繁使用破折号；优先用句号分句。
-- News 保持简洁，论文和代码资源集中放在 Selected Publications；GitHub 仓库链接沿用已有的 Stars / Forks 徽章形式。
+- News 保持简洁，论文和代码资源集中放在 Selected Publications；未确认录用的论文标为 Preprint；有公开 GitHub 仓库的论文都放 Code 链接；Stars 徽章只给 100 星以上的仓库，低于 100 的只留 Code 链接。
 - 像素猫保持小巧的长毛白猫造型，用蓬松尾巴、脸颊毛和短胡须表现特征。桌面端在个人信息下方的左侧空白区设置简洁的像素猫爬架，按剩余高度铺开立柱、错层平台和底部小窝，避免与 Google Scholar 之间留下大块空白；猫可以跳跃、追逐和休息，空间不足时退回底部。修改时验证侧栏避让、键盘操作、手机边界和 prefers-reduced-motion，避免装饰层阻挡正文操作。
 - 本文件是维护准则，不作为访客可见的主页内容；在 Jekyll 配置中保持排除。

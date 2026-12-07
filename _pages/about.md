@@ -18,15 +18,15 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 <div style="font-size: 1.1em;" markdown="1">
-I'm a first-year CS PhD student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca).
+I'm a first-year CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research focuses on reasoning and post-training for language and multimodal models.
 
-My current research focuses on **Beyond Natural Language Reasoning**. I am interested in how models acquire generalizable reasoning abilities through computational processes that are not limited to natural language. My goal is to develop reusable, compositional, and transferable reasoning mechanisms that enable more flexible and generalizable intelligence.
+Currently, I am particularly interested in reasoning beyond natural language. On the explicit, symbolic side, I study code generation, where models write programs whose execution or rendering provides verifiable signals for learning. On the implicit, latent side, I explore the internal representations of LLMs and VLMs, including their geometric structure, verifiability, and ability to model the 3D world. I also study looped models that perform latent reasoning by scaling computation iteratively along model depth.
 </div>
 
-{% include reasoning-structures.html %}
+{% include research-focus.html %}
 
 <div style="font-size: 1.1em;" markdown="1">
-My previous work spans multimodal representation learning, generative modeling, and reasoning. I welcome discussions and potential collaborations. You can find my publications on [Google Scholar](https://scholar.google.com/citations?user=1UKUQUEAAAAJ&hl=zh-CN).
+I'm always open to discussions and potential collaborations. A full list of my publications is available on [Google Scholar](https://scholar.google.com/citations?user=1UKUQUEAAAAJ&hl=zh-CN).
 </div>
 
 <!-- <p style="font-size: 0.85em; font-style: italic; color: #888;">(Note: You might notice some early Medical AI publications on my Google Scholar. These stem from my first-year lab rotation exploring probabilistic modeling and uncertainty estimation. While I maintain close ties with my brilliant former colleagues, my research is now entirely focused on domain-agnostic multimodal systems.)</p> -->
@@ -35,8 +35,8 @@ My previous work spans multimodal representation learning, generative modeling, 
 # 🔥 News
 <div class="news-window" markdown="1">
 - *2026.10*: Released [AesCode](https://microsoft.github.io/AesCode/), our work on aesthetic code generation with decoupled cross-modal rewards.
-- *2026.05*: [BMC](https://arxiv.org/abs/TBD) accepted to **ICML 2026**.
-- *2026.03*: Two papers ([MacTok](https://github.com/alienflm/MacTok) and [GIFT](https://arxiv.org/abs/TBD)) accepted to **CVPR 2026**, with **MacTok selected as a Highlight**.
+- *2026.05*: [BMC](https://arxiv.org/abs/2604.16565) accepted to **ICML 2026**.
+- *2026.03*: Two papers ([MacTok](https://github.com/alienflm/MacTok) and [GIFT](https://arxiv.org/abs/2603.25072)) accepted to **CVPR 2026**, with **MacTok selected as a Highlight**.
 - *2026.02*: Joined Microsoft Research Asia (MSRA) as a Research Intern.
 - *2026.02*: Two papers ([ARTDECO](https://arxiv.org/pdf/2510.08551) and [IVQ](https://openreview.net/pdf?id=9M2VrpAtR1)) accepted to **ICLR 2026**.
 - *2025.09*: Two papers ([GOOD](https://arxiv.org/pdf/2510.17131) and [OrderMind](https://arxiv.org/pdf/2510.25138)) accepted to **NeurIPS 2025**.
@@ -50,169 +50,180 @@ My previous work spans multimodal representation learning, generative modeling, 
 
 # 📝 Selected Publications
 
-My work spans multimodal representation learning, visual generation, and reasoning, informing my current interests in how models learn, reason, and improve.
+A selection of work that reflects my current focus. First-author and co-first-author papers are marked with a colored bar. <sup>#</sup> Equal contribution.
 
-<sup>#</sup> Equal contribution.
+<div class="pub-section">
 
-<!-- ========================================================================================================================== -->
+<section class="pub-group">
+<h2>LLM/MLLM Reasoning and Post-Training</h2>
+<p class="pub-group-desc">Training language and multimodal models with rewards, verification, and distillation, including generating visual content as code.</p>
+<ul class="pub-list">
+<li class="pub-item pub-lead pub-featured">
+  <a class="pub-thumb" href="images/2026_10_AesCode/overview.png" aria-label="View the AesCode figure"><img src="images/2026_10_AesCode/overview.png" alt="AesCode overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2610.18860">AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards</a></div>
+  <div class="pub-authors"><strong>Xin Gao</strong>, Yifan Yang, Xin Li, Pan Wang, Yan Li, Muzhao Tian, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Leandros Tassiulas, Rex Ying, Ji Li, Chong Luo</div>
+  <p class="pub-summary">Trains models to generate editable visual artifacts as code, using design-graph supervision and decoupled cross-modal rewards to learn aesthetics from images while preserving prompt-specified content.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2610.18860">Paper</a><a href="https://microsoft.github.io/AesCode/">Project page</a><a href="https://github.com/microsoft/AesCode">Code</a><a class="pub-badge" href="https://github.com/microsoft/AesCode"><img src="https://img.shields.io/github/stars/microsoft/AesCode?style=social" alt="GitHub stars"></a></div>
+  </div>
+  <div class="pub-gallery">
+    <a href="images/2026_10_AesCode/gallery/sample1.jpg" aria-label="AesCode output: quality control dashboard"><img src="images/2026_10_AesCode/gallery/sample1.jpg" alt="AesCode output: quality control dashboard" loading="lazy"></a>
+    <a href="images/2026_10_AesCode/gallery/sample2.jpg" aria-label="AesCode output: model selection diagram"><img src="images/2026_10_AesCode/gallery/sample2.jpg" alt="AesCode output: model selection diagram" loading="lazy"></a>
+    <a href="images/2026_10_AesCode/gallery/sample3.jpg" aria-label="AesCode output: data relationship infographic"><img src="images/2026_10_AesCode/gallery/sample3.jpg" alt="AesCode output: data relationship infographic" loading="lazy"></a>
+    <a href="images/2026_10_AesCode/gallery/sample4.jpg" aria-label="AesCode output: product timeline poster"><img src="images/2026_10_AesCode/gallery/sample4.jpg" alt="AesCode output: product timeline poster" loading="lazy"></a>
+    <a class="pub-gallery-more" href="https://microsoft.github.io/AesCode/"><span>Explore more</span><span class="pub-gallery-arrow" aria-hidden="true">&rarr;</span></a>
+  </div>
+</li>
+<li class="pub-item pub-lead">
+  <a class="pub-thumb" href="images/2026_05_BMC/BMC.png" aria-label="View the Reasoning on the Manifold figure"><img src="images/2026_05_BMC/BMC.png" alt="Reasoning on the Manifold overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">ICML 2026</span><a class="pub-title" href="https://arxiv.org/abs/2604.16565">Reasoning on the Manifold: Bidirectional Consistency for Self-Verification in Diffusion Language Models</a></div>
+  <div class="pub-authors">Jiaoyang Ruan<sup>#</sup>, <strong>Xin Gao</strong><sup>#</sup>, Yinda Chen, Hengyu Zeng, Liang Du, Guanghao Li, Jie Fu, Jian Pu</div>
+  <p class="pub-summary">Frames verifiable reasoning trajectories in diffusion language models as stable paths on a high-density manifold, which gives an unsupervised signal for self-verification.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2604.16565">Paper</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2026_09_DNMOPD/teaser.png" aria-label="View the Beyond Teacher Assignment figure"><img src="images/2026_09_DNMOPD/teaser.png" alt="Beyond Teacher Assignment overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2609.35347">Beyond Teacher Assignment: Domain-Normalized Multi-Teacher On-Policy Distillation</a></div>
+  <div class="pub-authors">Xin Li, Hao Jiang, <strong>Xin Gao</strong>, Annan Wang, Yuchen Xie, Jinghao Guo, Xingwei Qu, Yichi Zhang, Chau Yuen</div>
+  <p class="pub-summary">Merges RL-trained specialist models into one student through multi-teacher on-policy distillation, rescaling each domain's feedback by its measured spread so that no single domain dominates the updates.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2609.35347">Paper</a><a href="https://lixin.ai/DN-MOPD/">Project page</a><a href="https://github.com/LiXin97/DN-MOPD">Code</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2026_10_SYNC/teaser.png" aria-label="View the Share the Symbol, Not the Vector figure"><img src="images/2026_10_SYNC/teaser.png" alt="Share the Symbol, Not the Vector overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2610.19696">Share the Symbol, Not the Vector: Training-Free Fact Communication Across Language Models</a></div>
+  <div class="pub-authors">Xin Li, Mengbing Liu, Hao Jiang, <strong>Xin Gao</strong>, Annan Wang, Xingwei Qu, Yichi Zhang, Chau Yuen</div>
+  <p class="pub-summary">A word-indexed interface that lets heterogeneous language models share facts through their hidden states, without fine-tuning or a learned translator.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2610.19696">Paper</a><a href="https://lixin.ai/SYNC/">Project page</a><a href="https://github.com/LiXin97/SYNC">Code</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2025_09_order/order.png" aria-label="View the Learning Spatial-Aware Manipulation Ordering figure"><img src="images/2025_09_order/order.png" alt="Learning Spatial-Aware Manipulation Ordering overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">NeurIPS 2025</span><a class="pub-title" href="https://arxiv.org/abs/2510.25138">Learning Spatial-Aware Manipulation Ordering</a></div>
+  <div class="pub-authors">Yuxiang Yan, Zhiyuan Zhou, <strong>Xin Gao</strong>, Guanghao Li, Shenglin Li, Jiaqi Chen, Qunyan Pu, Jian Pu</div>
+  <p class="pub-summary">Learns object manipulation priorities from spatial context with a kNN spatial graph, supervised by situational knowledge distilled from vision-language models.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2510.25138">Paper</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2025_09_Loong/Loong.png" aria-label="View the Loong figure"><img src="images/2025_09_Loong/Loong.png" alt="Loong overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">NeurIPS 2025 Workshop</span><a class="pub-title" href="https://arxiv.org/abs/2509.03059">Loong: Synthesize Long Chain-of-Thoughts at Scale through Verifiers</a></div>
+  <div class="pub-authors">Xingyue Huang, Rishabh, Gregor Franke, Ziyi Yang, Jiamu Bai, Weijie Bai, Jinhe Bi, Zifeng Ding, Yiqun Duan, Chengyu Fan, Wendong Fan, <strong>Xin Gao</strong> et al.</div>
+  <p class="pub-summary">An open-source framework that pairs verifiers with a modular generator to synthesize verifiable chain-of-thought data at scale across domains.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2509.03059">Paper</a><a href="https://github.com/camel-ai/loong">Code</a><a class="pub-badge" href="https://github.com/camel-ai/loong"><img src="https://img.shields.io/github/stars/camel-ai/loong?style=social" alt="GitHub stars"></a></div>
+  </div>
+</li>
+</ul>
+</section>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/2026_10_AesCode/overview.png' alt="AesCode training pipeline with design graph supervision and decoupled cross-modal rewards" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<section class="pub-group">
+<h2>Multimodal Representation and Generation</h2>
+<p class="pub-group-desc">Visual tokenizers, latent representations, diffusion models, and 3D reconstruction.</p>
+<ul class="pub-list">
+<li class="pub-item pub-lead">
+  <a class="pub-thumb" href="images/2026_02_MacTok/mactok.png" aria-label="View the MacTok figure"><img src="images/2026_02_MacTok/mactok.png" alt="MacTok overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue pub-venue-hl">CVPR 2026 · Highlight</span><a class="pub-title" href="https://cvpr.thecvf.com/virtual/2026/poster/36668">MacTok: Robust Continuous Tokenization for Image Generation</a></div>
+  <div class="pub-authors">Hengyu Zeng<sup>#</sup>, <strong>Xin Gao</strong><sup>#</sup>, Guanghao Li, Yuxiang Yan, Jiaoyang Ruan, Junpeng Ma, Haoyu Albert Wang, Jian Pu</div>
+  <p class="pub-summary">Addresses posterior collapse in continuous image tokenizers with DINO-guided semantic masking and multi-level representation alignment.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2603.29634">Paper</a><a href="https://github.com/alienflm/MacTok">Code</a></div>
+  </div>
+</li>
+<li class="pub-item pub-lead">
+  <a class="pub-thumb" href="images/2025_01_MVP/MVP_Pipeline.png" aria-label="View the MVP figure"><img src="images/2025_01_MVP/MVP_Pipeline.png" alt="MVP overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">ICLR 2025</span><a class="pub-title" href="https://openreview.net/pdf?id=s4MwstmB8o">MVP: Deep Incomplete Multi-view Learning via Cyclic Permutation of VAEs</a></div>
+  <div class="pub-authors"><strong>Xin Gao</strong>, Jian Pu</div>
+  <p class="pub-summary">Learns from incomplete multi-view data through latent-space correspondences across VAEs, inferring missing modalities even when views are missing irregularly.</p>
+  <div class="pub-links"><a href="https://openreview.net/pdf?id=s4MwstmB8o">Paper</a><a href="https://github.com/gaoxin492/MVP">Code</a></div>
+  </div>
+</li>
+<li class="pub-item pub-lead">
+  <a class="pub-thumb" href="images/2025_09_GOOD/GOOD.png" aria-label="View the GOOD figure"><img src="images/2025_09_GOOD/GOOD.png" alt="GOOD overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">NeurIPS 2025</span><a class="pub-title" href="https://arxiv.org/abs/2510.17131">GOOD: Training-Free Guided Diffusion Sampling for Out-of-Distribution Detection</a></div>
+  <div class="pub-authors"><strong>Xin Gao</strong>, Jiyao Liu, Guanghao Li, Yueming Lyu, Jianxiong Gao, Weichen Yu, Ningsheng Xu, Liang Wang, Caifeng Shan, Ziwei Liu, Chenyang Si</div>
+  <p class="pub-summary">A training-free diffusion guidance framework that steers sampling with image-level and feature-level gradients to generate diverse, controllable OOD examples.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2510.17131">Paper</a><a href="https://github.com/gaoxin492/GOOD">Code</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2026_01_Artdeco/Artdeco.png" aria-label="View the ARTDECO figure"><img src="images/2026_01_Artdeco/Artdeco.png" alt="ARTDECO overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">ICLR 2026</span><a class="pub-title" href="https://arxiv.org/abs/2510.08551">ARTDECO: Toward High-Fidelity On-the-Fly Reconstruction with Hierarchical Gaussian Structure and Feed-Forward Guidance</a></div>
+  <div class="pub-authors">Guanghao Li, Kerui Ren, Linning Xu, Zhewen Zheng, Changjian Jiang, <strong>Xin Gao</strong>, Bo Dai, Jian Pu, Mulin Yu, Jiangmiao Pang</div>
+  <p class="pub-summary">Combines feed-forward 3D foundation models with SLAM-style optimization and a hierarchical Gaussian scene representation for on-the-fly monocular 3D reconstruction.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2510.08551">Paper</a><a href="https://city-super.github.io/artdeco/">Project page</a><a href="https://github.com/Sage-PhysicalAI/ARTDECO">Code</a><a class="pub-badge" href="https://github.com/Sage-PhysicalAI/ARTDECO"><img src="https://img.shields.io/github/stars/Sage-PhysicalAI/ARTDECO?style=social" alt="GitHub stars"></a></div>
+  </div>
+</li>
+</ul>
+</section>
 
-[AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards](https://arxiv.org/abs/2610.18860)
+<section class="pub-group">
+<h2>Benchmarks and Evaluation</h2>
+<p class="pub-group-desc">Benchmarks for multimodal perception, visual content generation, and the safety of model reasoning.</p>
+<ul class="pub-list">
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2025_10_MedQBench/framework.jpg" aria-label="View the MedQ-Bench figure"><img src="images/2025_10_MedQBench/framework.jpg" alt="MedQ-Bench overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue pub-venue-hl">EMNLP 2026 · Outstanding Paper</span><a class="pub-title" href="https://arxiv.org/abs/2510.01691">MedQ-Bench: Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?</a></div>
+  <div class="pub-authors">Jiyao Liu, Jinjie Wei, Wanying Qu, Chenglong Ma, Junzhi Ning, Yunheng Li, Ying Chen, Jiafan Zhang, Pengcheng Chen, <strong>Xin Gao</strong> et al.</div>
+  <p class="pub-summary">A benchmark for language-based medical image quality assessment with MLLMs, covering perception and description tasks across five imaging modalities.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2510.01691">Paper</a><a href="https://github.com/liujiyaoFDU/MedQ-Bench">Code</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2026_03_BizGenEval/pipeline.png" aria-label="View the BizGenEval figure"><img src="images/2026_03_BizGenEval/pipeline.png" alt="BizGenEval overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2603.25732">BizGenEval: A Systematic Benchmark for Commercial Visual Content Generation</a></div>
+  <div class="pub-authors">Yan Li, Zezi Zeng, Ziwei Zhou, <strong>Xin Gao</strong>, Muzhao Tian, Yifan Yang, Mingxi Cheng, Qi Dai, Yuqing Yang, Lili Qiu, Zhendong Wang, Zhengyuan Yang, Xue Yang, Lijuan Wang, Ji Li, Chong Luo</div>
+  <p class="pub-summary">Benchmarks visual content generation on slides, charts, webpages, posters, and scientific figures, covering text rendering, layout control, attribute binding, and knowledge-based reasoning.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2603.25732">Paper</a><a href="https://aka.ms/BizGenEval">Project page</a><a href="https://github.com/microsoft/BizGenEval">Code</a></div>
+  </div>
+</li>
+<li class="pub-item pub-lead">
+  <a class="pub-thumb" href="images/2025_11_SafeRBench/framework.png" aria-label="View the SafeRBench figure"><img src="images/2025_11_SafeRBench/framework.png" alt="SafeRBench overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2025</span><a class="pub-title" href="https://arxiv.org/abs/2511.15169">SafeRBench: Dissecting the Reasoning Safety of Large Language Models</a></div>
+  <div class="pub-authors"><strong>Xin Gao</strong>, Shaohan Yu, Zerui Chen, Yueming Lyu, Weichen Yu, Guanghao Li, Jiyao Liu, Jianxiong Gao, Jian Liang, Ziwei Liu, Chenyang Si</div>
+  <p class="pub-summary">Evaluates the safety of large reasoning models end to end, from the input through the reasoning trace to the final answer, instead of checking the final output alone.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2511.15169">Paper</a></div>
+  </div>
+</li>
+</ul>
+</section>
 
-**Xin Gao**, Yifan Yang, Xin Li, Pan Wang, Yan Li, Muzhao Tian, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Leandros Tassiulas, Rex Ying, Ji Li, Chong Luo
+<section class="pub-group">
+<h2>Agents with Grounded Feedback</h2>
+<p class="pub-group-desc">Collaborative work on agentic systems that refine their output from rendered results and human feedback.</p>
+<ul class="pub-list">
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2026_08_ReDeck/fig1.png" aria-label="View the ReDeck figure"><img src="images/2026_08_ReDeck/fig1.png" alt="ReDeck overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2609.00194">ReDeck: Step-Level Render-Grounded Refinement for Document-to-Slide Generation</a></div>
+  <div class="pub-authors">Muzhao Tian, Zezi Zeng, Yifan Yang, <strong>Xin Gao</strong>, Yan Li, Zisu Huang, Xiaohua Wang, Changze Lv, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Ji Li, Chong Luo</div>
+  <p class="pub-summary">Decomposes slide revision into atomic edit actions and returns renderer-derived observations after each step, so a slide agent can locate and repair layout failures as they appear.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2609.00194">Paper</a><a href="https://github.com/microsoft/ReDeck">Code</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2026_12_EvalOpt/teaser.png" aria-label="View the EvalOpt figure"><img src="images/2026_12_EvalOpt/teaser.png" alt="EvalOpt overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2612.02431">EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback</a></div>
+  <div class="pub-authors">Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, <strong>Xin Gao</strong>, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo</div>
+  <p class="pub-summary">Evolves evaluators for open-ended tasks from human preference feedback while keeping base-model weights fixed, so that automatic judgments align better with people.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2612.02431">Paper</a><a href="https://microsoft.github.io/EvalOpt/">Project page</a><a href="https://github.com/microsoft/EvalOpt">Code</a></div>
+  </div>
+</li>
+</ul>
+</section>
 
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Code Generation</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Reinforcement Learning with Verifiable Rewards (RLVR)</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Multimodal Learning</span></div>
-
-[![GitHub Stars](https://img.shields.io/github/stars/microsoft/AesCode?style=social)](https://github.com/microsoft/AesCode)
-[![GitHub Forks](https://img.shields.io/github/forks/microsoft/AesCode?style=social)](https://github.com/microsoft/AesCode)
-[[Project page]](https://microsoft.github.io/AesCode/)
-
-- **AesCode** uses design-graph supervision and decoupled cross-modal rewards to generate editable visual artifacts as code, learning aesthetic guidance from images while preserving prompt-specified content.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/2025_01_MVP/MVP_Pipeline.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MVP: Deep Incomplete Multi-view Learning via Cyclic Permutation of VAEs](https://openreview.net/pdf?id=s4MwstmB8o)
-
- **Xin Gao**, Jian Pu
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Multi-modal Learning</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Latent Space</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Cross-modal Generation</span></div>
-[![GitHub Stars](https://img.shields.io/github/stars/gaoxin492/MVP?style=social)](https://github.com/gaoxin492/MVP)
-[![GitHub Forks](https://img.shields.io/github/forks/gaoxin492/MVP?style=social)](https://github.com/gaoxin492/MVP)
-[[Project page]](https://github.com/gaoxin/MVP)
-
-- **MVP** introduces a robust generative approach to incomplete multi-view representation learning by leveraging latent space correspondences in Variational Auto-Encoders. This enables the inference of missing modalities and enhances multi-view consistency even with irregularly missing information.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 · Highlight</div><img src='images/2026_02_MacTok/mactok.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MacTok: Robust Continuous Tokenization for Image Generation](https://cvpr.thecvf.com/virtual/2026/poster/36668)
-
-Hengyu Zeng<sup>#</sup>, **Xin Gao**<sup>#</sup>, Guanghao Li, Yuxiang Yan, Jiaoyang Ruan, Junpeng Ma, Haoyu Albert Wang, Jian Pu
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Continuous Tokenization</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Posterior Collapse</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Image Generation</span></div>
-[![GitHub Stars](https://img.shields.io/github/stars/alienflm/MacTok?style=social)](https://github.com/alienflm/MacTok)
-[![GitHub Forks](https://img.shields.io/github/forks/alienflm/MacTok?style=social)](https://github.com/alienflm/MacTok)
-
-- **MacTok** addresses the severe "posterior collapse" failure in continuous image tokenizers. By introducing DINO-guided semantic masking and multi-level representation alignment, it forces the model to infer robust semantics from incomplete visual evidence, yielding state-of-the-art generation fidelity.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/2026_05_BMC/BMC.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Reasoning on the Manifold: Bidirectional Consistency for Self-Verification in Diffusion Language Models](https://arxiv.org/abs/TBD)
-
-Jiaoyang Ruan<sup>#</sup>, **Xin Gao**<sup>#</sup>, Yinda Chen, Hengyu Zeng, Liang Du, Guanghao Li, Jie Fu, Jian Pu
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Diffusion Language Models</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Reasoning</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Self-Verification</span></div>
-- **BMC** introduces a geometric perspective to reasoning in Diffusion Language Models. By framing verifiable trajectories as stable paths on a high-density manifold, it provides an unsupervised mechanism for logical self-verification, empowering models to dynamically verify generation steps and self-evolve.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025</div><img src='images/2025_09_GOOD/GOOD.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[GOOD: Training-Free Guided Diffusion Sampling for Out-of-Distribution Detection](https://arxiv.org/pdf/2510.17131)
-
-**Xin Gao**, Jiyao Liu, Guanghao Li, Yueming Lyu, Jianxiong Gao, Weichen Yu, Ningsheng Xu, Liang Wang, Caifeng Shan, Ziwei Liu, Chenyang Si
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Diffusion Models</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Diffusion Sampling</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Out-of-distribution</span></div>
-- **GOOD** is a training-free diffusion guidance framework that shapes a robust OOD/ID classification boundary. It steers sampling with image-level and feature-level gradients to systematically generate diverse, controllable OOD examples for robust decision-making.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 Workshop</div><img src='images/2025_09_Loong/Loong.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Loong: Synthesize Long Chain-of-Thoughts at Scale through Verifiers](https://arxiv.org/abs/2509.03059)
-
-Xingyue Huang, Rishabh, Gregor Franke, Ziyi Yang, Jiamu Bai, Weijie Bai, Jinhe Bi, Zifeng Ding, Yiqun Duan, Chengyu Fan, Wendong Fan, **Xin Gao** et al.
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">LLM</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Reasoning</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">RLVR</span></div>
-[![GitHub Stars](https://img.shields.io/github/stars/camel-ai/loong?style=social)](https://github.com/camel-ai/loong)
-[![GitHub Forks](https://img.shields.io/github/forks/camel-ai/loong?style=social)](https://github.com/camel-ai/loong)
-[[Project page]](https://github.com/camel-ai/loong)
-
-- **Loong** is an open-source framework for scalable, verifiable Chain-of-Thought (CoT) reasoning data generation. It pairs a large benchmark with a modular generator forming an agent–environment loop for broad-domain reasoning training and verification.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><a href='images/2025_06_DarkISP/framework.png' aria-label="View the full-size Dark-ISP framework"><img src='images/2025_06_DarkISP/framework.png' alt="Dark-ISP framework: (a) task-driven RAW image processing, (b) adaptive linear component, and (c) nonlinear component" width="100%"></a></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Dark-ISP: Enhancing RAW Image Processing for Low-Light Object Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Guo_Dark-ISP_Enhancing_RAW_Image_Processing_for_Low-Light_Object_Detection_ICCV_2025_paper.html)
-
-Jiasheng Guo<sup>#</sup>, **Xin Gao**<sup>#</sup>, Yuxiang Yan, Guanghao Li, Jian Pu
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Image Processing</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Physics Priors</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Object Detection</span></div>
-
-- **Dark-ISP** learns to process RAW sensor data for downstream detection rather than visual enhancement alone. It combines adaptive, physics-informed linear and nonlinear modules with self-boost regularization to improve low-light object detection in a lightweight, end-to-end pipeline.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025</div><img src='images/2025_09_order/order.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Learning Spatial-Aware Manipulation Ordering](https://arxiv.org/pdf/2510.25138)
-
-Yuxiang Yan, Zhiyuan Zhou, **Xin Gao**, Guanghao Li, Shenglin Li, Jiaqi Chen, Qunyan Pu, Jian Pu
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Spatial Reasoning</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Vision-Language Models</span></div>
-- **OrderMind** is a spatial-aware manipulation ordering framework that learns object priorities from local geometry via a kNN spatial graph and a lightweight module, supervised by VLM-distilled situational knowledge for robotic embodied tasks.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/2026_01_IVQ/IVQ.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Escaping Low-Rank Traps: Interpretable Visual Concept Learning via Implicit Vector Quantization](https://openreview.net/pdf?id=9M2VrpAtR1)
-
-Shujian Gao, Yuan Wang, Chenglong Ma, **Xin Gao**, Jiangtao Yan, Junzhi Ning, Cheng Tang, Changkai Ji, Huihui Xu, Wei Li, Ziyan Huang et al.
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Visual Concept Learning</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Representation Learning</span></div>
-- **IVQ** acts as a structural regularizer to address representational collapse in Concept Bottleneck Models (CBMs). It anchors patch features to learned semantic prototypes continuously, preserving a high-rank, explainable representation space for visual concept learning.
-</div>
-</div>
-
-<!-- ========================================================================================================================== -->
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/2026_01_Artdeco/Artdeco.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[ARTDECO: Toward High-Fidelity On-the-Fly Reconstruction with Hierarchical Gaussian Structure and Feed-Forward Guidance](https://arxiv.org/pdf/2510.08551)
-
- Guanghao Li, Kerui Ren, Linning Xu, Zhewen Zheng, Changjian Jiang, **Xin Gao**, Bo Dai, Jian Pu, Mulin Yu, Jiangmiao Pang
-
-<div style="margin-top: 8px;"><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">Scene Reconstruction</span><span style="background-color: #f1f8ff; color: #0366d6; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; border: 1px solid #c8e1ff; margin-right: 6px; display: inline-block;">3D Foundation Models</span></div>
-[![GitHub Stars](https://img.shields.io/github/stars/InternRobotics/ARTDECO?style=social)](https://github.com/InternRobotics/ARTDECO)
-[![GitHub Forks](https://img.shields.io/github/forks/InternRobotics/ARTDECO?style=social)](https://github.com/InternRobotics/ARTDECO)
-[[Project page]](https://city-super.github.io/artdeco/)
-
-- **ARTDECO** unifies feed-forward 3D foundation priors with SLAM-style global optimization. It utilizes a hierarchical 3D Gaussian scene representation to achieve efficient, robust, and high-fidelity on-the-fly monocular 3D reconstruction.
-</div>
 </div>
 
 # 👨‍💼 Academic Service
