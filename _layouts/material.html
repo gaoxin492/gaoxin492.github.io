@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+
+  <body class="hero-layout">
+
+    {% include masthead.html %}
+
+    <main class="site-shell">
+      <article class="site-page material-page">
+        <a class="material-back" href="{{ '/#materials' | relative_url }}" target="_self"><span aria-hidden="true">&larr;</span> Learning Materials</a>
+
+        <header class="material-head">
+          <p class="material-kicker">{{ page.kind }}{% if page.date_label %} <span aria-hidden="true">·</span> {{ page.date_label }}{% endif %}</p>
+          <h1 class="material-title">{{ page.title }}</h1>
+          <div class="material-summary">{{ content }}</div>
+        </header>
+
+        <section class="material-viewer" data-pdf="{{ page.pdf | relative_url }}" aria-label="{{ page.title }}, full document">
+          <div class="material-viewer__status" role="status">Loading the document…</div>
+          <div class="material-viewer__pages"></div>
+        </section>
+      </article>
+    </main>
+
+    <div class="material-counter" hidden><span class="material-counter__current">1</span> / <span class="material-counter__total">1</span></div>
+
+    <footer class="site-footer">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</p>
+    </footer>
+
+    <script src="{{ '/assets/js/pdf.js' | relative_url }}"></script>
+    <script>
+      window.MATERIAL_WORKER = "{{ '/assets/js/pdf.worker.js' | relative_url }}";
+    </script>
+    <script src="{{ '/assets/js/material-viewer.js' | relative_url }}"></script>
+    {% include pixel-cats.html %}
+    {% include scripts.html %}
+
+  </body>
+</html>

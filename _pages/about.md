@@ -24,16 +24,14 @@ I'm a first-year CS Ph.D. student at Yale University, advised by Prof. [Rex Ying
 
 Currently, I am particularly interested in reasoning beyond natural language. On the explicit, symbolic side, I study code generation, where models write programs whose execution or rendering provides verifiable signals for learning. On the implicit, latent side, I explore the internal representations of LLMs and VLMs, including their geometric structure, verifiability, and ability to model the 3D world. I also study looped models that perform latent reasoning by scaling computation iteratively along model depth.
 
-{% include research-focus.html %}
-
-I'm always open to discussions and potential collaborations. A full list of my publications is available on [Google Scholar](https://scholar.google.com/citations?user=1UKUQUEAAAAJ&hl=zh-CN).
+I'm always open to discussions and potential collaborations.
 </div>
 <div class="hero__side">
 <div class="hero__photo"><img src="{{ site.author.avatar }}" alt="Portrait of {{ site.author.name }}"></div>
 <ul class="hero__links">
-  <li><a href="mailto:{{ site.author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
-  <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
-  <li><a href="{{ site.author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+  <li><a class="hero__link hero__link--email" href="mailto:{{ site.author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i><span>Email</span></a></li>
+  <li><a class="hero__link hero__link--github" href="https://github.com/{{ site.author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
+  <li><a class="hero__link hero__link--scholar" href="{{ site.author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i><span>Google Scholar</span></a></li>
 </ul>
 </div>
 </section>
@@ -44,6 +42,7 @@ I'm always open to discussions and potential collaborations. A full list of my p
 # News
 {: #news}
 <div class="news-window" markdown="1">
+- *2026.12*: I'll be at **NeurIPS 2026** in Atlanta from December 8 to 12. Happy to meet for a coffee chat.
 - *2026.10*: Released [AesCode](https://microsoft.github.io/AesCode/), our work on aesthetic code generation with decoupled cross-modal rewards.
 - *2026.05*: [BMC](https://arxiv.org/abs/2604.16565) accepted to **ICML 2026**.
 - *2026.03*: Two papers ([MacTok](https://github.com/alienflm/MacTok) and [GIFT](https://arxiv.org/abs/2603.25072)) accepted to **CVPR 2026**, with **MacTok selected as a Highlight**.
@@ -257,9 +256,30 @@ A selection of work that reflects my current focus. First-author and co-first-au
 # Learning Materials
 {: #materials}
 
-😁 If you want the following material without watermarks, please contact me using the email address and specify your intended use.  
+Talks and tutorial notes. Click a title to expand it. If you would like a copy without watermarks, please email me and mention your intended use.
 
-## Material 1: [Frontiers in Diffusion Model Technologies (1)](1-diffusion-page)
+<details class="material" markdown="1">
+<summary><span class="material__index">01</span><span class="material__title">From Self-Verification in dLLMs to Beyond Natural Language Reasoning</span><span class="material__kind">Talk</span></summary>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <img src='images/materials/beyond-nl-talk.png' alt="Title slide of the talk" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+  Slides from a joint group meeting of Prof. Rex Ying's and Prof. Arman Cohan's groups at Yale in November 2026. The talk starts from **Bidirectional Manifold Consistency (BMC)**, a self-verification signal for diffusion language models, and then turns to **reasoning beyond natural language**.
+
+  </div>
+</div>
+
+<p class="material__open"><a href="4-beyond-nl-talk-page">Open the full material <span aria-hidden="true">&rarr;</span></a></p>
+
+</details>
+
+<details class="material" markdown="1">
+<summary><span class="material__index">02</span><span class="material__title">Frontiers in Diffusion Model Technologies (1)</span></summary>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -274,8 +294,12 @@ A selection of work that reflects my current focus. First-author and co-first-au
   </div>
 </div>
 
+<p class="material__open"><a href="1-diffusion-page">Open the full material <span aria-hidden="true">&rarr;</span></a></p>
 
-## Material 2: [Tutorial of Information Geometry and t3-VAE](2-t3VAE-page)
+</details>
+
+<details class="material" markdown="1">
+<summary><span class="material__index">03</span><span class="material__title">Tutorial of Information Geometry and t3-VAE</span></summary>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -290,8 +314,12 @@ A selection of work that reflects my current focus. First-author and co-first-au
   </div>
 </div>
 
+<p class="material__open"><a href="2-t3VAE-page">Open the full material <span aria-hidden="true">&rarr;</span></a></p>
 
-## Material 3: [EM Algorithm and X-metric](3-xmetric-page)
+</details>
+
+<details class="material" markdown="1">
+<summary><span class="material__index">04</span><span class="material__title">EM Algorithm and X-metric</span></summary>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
@@ -306,10 +334,8 @@ A selection of work that reflects my current focus. First-author and co-first-au
   </div>
 </div>
 
+<p class="material__open"><a href="3-xmetric-page">Open the full material <span aria-hidden="true">&rarr;</span></a></p>
 
-
-
-
-
+</details>
 
 {% include pixel-cats.html %}

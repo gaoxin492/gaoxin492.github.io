@@ -40,26 +40,6 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-.page__content .research-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-    margin: 0.9rem 0 1.2rem;
-    padding: 0;
-    list-style: none;
-
-    li {
-        margin: 0;
-        padding: 0.2rem 0.75rem;
-        border: 1px solid #e3e3e8;
-        border-radius: 999px;
-        background: #f6f6f8;
-        color: #4b4c55;
-        font-size: 0.85rem;
-        line-height: 1.5;
-    }
-}
-
 // Custom pastel blue-pink palette (macaron style)
 $pastel-blue: #a9c8ff;
 $pastel-pink: #f7b6d8;
@@ -332,33 +312,6 @@ $scroll_offset : 2em;
 .page__content a:hover {
     color: darken($accent-blue, 8%);
     border-bottom-color: rgba(247, 182, 216, 0.75);
-}
-
-// Layout for learning material pages (PDF notes)
-.material-layout {
-    max-width: 960px;
-    margin: 1.5rem auto 0.75rem;
-    padding: 1.25rem 1.6rem;
-    border-radius: 1rem;
-    background: #ffffff;
-    border: 1px solid rgba(0, 0, 0, 0.03);
-    box-shadow: 0 10px 30px rgba(90, 141, 238, 0.06);
-}
-
-.material-layout h1 {
-    margin-top: 0;
-}
-
-.material-viewer {
-    max-width: 1100px;
-    margin: 0.25rem auto 2rem;
-    text-align: center;
-}
-
-.material-viewer-label {
-    font-size: 0.9rem;
-    color: #666;
-    margin-bottom: 0.5rem;
 }
 
 @import "pixel-cats";

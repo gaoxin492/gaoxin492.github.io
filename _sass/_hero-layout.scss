@@ -1,11 +1,29 @@
 // Single-column layout with a top hero. Replaces the theme's sidebar layout.
 $hl-ink: #24262b;
 $hl-muted: #62636c;
-$hl-width: 54rem;
+$hl-width: 58rem;
 $hl-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", "Noto Serif CJK SC", serif;
 
 html {
     scroll-behavior: smooth;
+}
+
+// Everything is sized in rem, so the base size scales the whole page.
+// Larger screens get a larger base so the page does not look lost in the window.
+@media (min-width: 900px) {
+    html { font-size: 16px; }
+}
+
+@media (min-width: 1280px) {
+    html { font-size: 17px; }
+}
+
+@media (min-width: 1600px) {
+    html { font-size: 18.5px; }
+}
+
+@media (min-width: 1900px) {
+    html { font-size: 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -63,6 +81,7 @@ body.hero-layout {
     display: flex;
     gap: 0.2rem;
     margin-left: auto;
+    margin-right: -0.7rem;
     overflow-x: auto;
     scrollbar-width: none;
 
@@ -92,7 +111,7 @@ body.hero-layout {
 .site-shell {
     max-width: $hl-width;
     margin: 0 auto;
-    padding: 0 1.25rem 4rem;
+    padding: 0 1.25rem 1.5rem;
 }
 
 .site-page .page__content {
@@ -124,9 +143,6 @@ body.hero-layout {
         line-height: 1.58;
     }
 
-    .research-tags {
-        margin: 0.8rem 0 0.9rem;
-    }
 }
 
 .page__content .hero__eyebrow {
@@ -163,7 +179,7 @@ body.hero-layout {
 .page__content .hero__links {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.45rem;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -172,35 +188,58 @@ body.hero-layout {
         margin: 0;
     }
 
-    a {
-        display: inline-flex;
+    a.hero__link {
+        display: flex;
         align-items: center;
-        gap: 0.45rem;
+        gap: 0.5rem;
         width: 100%;
         box-sizing: border-box;
-        padding: 0.42rem 0.95rem;
-        border: 1px solid rgba(90, 141, 238, 0.28);
+        padding: 0.38rem 0.85rem;
+        border: 0;
         border-radius: 999px;
-        background: #fff;
         color: $hl-ink;
-        font-size: 0.88rem;
+        font-size: 0.84rem;
         font-weight: 600;
-        transition: transform 0.15s ease-out, box-shadow 0.15s ease-out, border-color 0.15s ease-out;
+        line-height: 1.4;
+        transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
 
         &:hover {
-            transform: translateY(-2px);
-            border-color: transparent;
+            transform: translateY(-1px);
             color: $hl-ink;
-            box-shadow: 0 8px 22px rgba(90, 141, 238, 0.2);
+            box-shadow: 0 6px 16px rgba(90, 141, 238, 0.18);
         }
+
+        i {
+            flex: none;
+            font-size: 0.85rem;
+        }
+    }
+
+    // Three soft steps along the blue-to-pink gradient
+    a.hero__link--email {
+        background: #e3edff;
+
+        i { color: #4a78d6; }
+    }
+
+    a.hero__link--github {
+        background: #ece7fb;
+
+        i { color: #7a63c9; }
+    }
+
+    a.hero__link--scholar {
+        background: #fbe6f1;
+
+        i { color: #c6619e; }
     }
 }
 
 .hero__side {
     display: flex;
     flex-direction: column;
-    gap: 1.9rem;
-    margin-top: 1.2rem;
+    gap: 2rem;
+    margin-top: 0.25rem;
 }
 
 .hero__photo {
@@ -235,6 +274,7 @@ body.hero-layout {
     gap: 1rem;
     margin: 2.4rem 0 1rem;
     padding: 0;
+    border: 0;
     border-radius: 0;
     background: none;
     font-family: $hl-serif;
@@ -263,7 +303,7 @@ body.hero-layout {
 .site-footer {
     max-width: $hl-width;
     margin: 0 auto;
-    padding: 1.5rem 1.25rem 6.5rem;
+    padding: 1.5rem 1.25rem 2.5rem;
     color: #9a9ba5;
     font-size: 0.8rem;
     text-align: center;
@@ -279,8 +319,17 @@ body.hero-layout {
         padding: 0.6rem 1rem;
     }
 
+    .site-nav {
+        margin-right: 0;
+    }
+
     .site-shell {
-        padding: 0 1rem 3rem;
+        padding: 0 1rem 1rem;
+    }
+
+    // Leave room for the cats, which walk along the bottom edge on phones
+    .site-footer {
+        padding-bottom: 5.5rem;
     }
 
     .page__content .hero {
@@ -301,9 +350,9 @@ body.hero-layout {
         flex: 1 1 auto;
         gap: 0.4rem;
 
-        a {
-            padding: 0.3rem 0.8rem;
-            font-size: 0.82rem;
+        a.hero__link {
+            padding: 0.3rem 0.75rem;
+            font-size: 0.8rem;
         }
     }
 
@@ -328,5 +377,236 @@ body.hero-layout {
     .site-page .page__content h1 {
         margin-top: 2.4rem;
         font-size: 1.45rem;
+    }
+}
+
+// Learning materials: collapsed rows that expand on click
+.page__content details.material {
+    margin: 0 0 0.6rem;
+    border: 1px solid #ececf0;
+    border-radius: 0.8rem;
+    background: #fff;
+    transition: border-color 0.18s ease-out, box-shadow 0.18s ease-out;
+
+    &:hover,
+    &[open] {
+        border-color: rgba(90, 141, 238, 0.18);
+        box-shadow: 0 6px 20px rgba(90, 141, 238, 0.1);
+    }
+
+    summary {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 0.8rem 1.1rem;
+        cursor: pointer;
+        list-style: none;
+        font-weight: 600;
+        color: $hl-ink;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "";
+            flex: none;
+            width: 0.5rem;
+            height: 0.5rem;
+            margin-left: auto;
+            border-right: 2px solid #9aa7c7;
+            border-bottom: 2px solid #9aa7c7;
+            transform: rotate(45deg);
+            transition: transform 0.18s ease-out;
+        }
+
+        &:focus-visible {
+            outline: 2px solid #a9c8ff;
+            outline-offset: 2px;
+            border-radius: 0.8rem;
+        }
+    }
+
+    &[open] summary::after {
+        transform: rotate(-135deg);
+    }
+
+    .material__index {
+        flex: none;
+        padding: 0.05rem 0.5rem;
+        border-radius: 999px;
+        background: linear-gradient(135deg, rgba(169, 200, 255, 0.35), rgba(247, 182, 216, 0.35));
+        color: #4a5fa8;
+        font-size: 0.72rem;
+    }
+
+    .material__title {
+        font-size: 0.98rem;
+        line-height: 1.4;
+    }
+
+    .paper-box {
+        margin: 0;
+        padding: 0.4rem 1.1rem 0.6rem;
+        border: 0;
+        border-radius: 0;
+        background: none;
+        box-shadow: none;
+
+        &:hover {
+            transform: none;
+            box-shadow: none;
+        }
+    }
+
+    .material__open {
+        margin: 0;
+        padding: 0 1.1rem 1rem;
+        font-size: 0.88rem;
+        font-weight: 600;
+    }
+}
+
+.page__content details.material .material__kind {
+    flex: none;
+    margin-left: 0.2rem;
+    padding: 0.05rem 0.55rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, $pastel-blue, $pastel-pink);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+// Standalone page for one learning material
+.material-page {
+    padding-top: 2rem;
+}
+
+.material-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: #eef2fb;
+    color: #4a5fa8;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s ease-out;
+
+    &:hover {
+        background: #e0e8fb;
+        color: #4a5fa8;
+    }
+}
+
+.material-head {
+    max-width: 44rem;
+    margin: 1.6rem 0 2rem;
+}
+
+.material-kicker {
+    margin: 0 0 0.5rem;
+    color: #5a79b8;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.material-title {
+    margin: 0 0 0.9rem;
+    font-family: $hl-serif;
+    font-size: 2.3rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: $hl-ink;
+}
+
+.material-summary {
+    color: $hl-muted;
+    font-size: 0.97rem;
+    line-height: 1.65;
+
+    p {
+        margin: 0 0 0.6rem;
+    }
+
+    a {
+        color: $accent-blue;
+    }
+}
+
+.material-viewer__status {
+    padding: 3rem 1rem;
+    border: 1px dashed rgba(90, 141, 238, 0.3);
+    border-radius: 1rem;
+    color: $hl-muted;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.material-viewer__pages {
+    display: grid;
+    gap: 1.2rem;
+}
+
+.material-page-frame {
+    position: relative;
+    width: 100%;
+    border: 1px solid #ececf0;
+    border-radius: 0.9rem;
+    background: linear-gradient(135deg, rgba(169, 200, 255, 0.12), rgba(247, 182, 216, 0.12));
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+
+    canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+.material-counter {
+    position: fixed;
+    right: 1.2rem;
+    bottom: 1.2rem;
+    z-index: 25;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(36, 38, 43, 0.82);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+
+    &[hidden] {
+        display: none;
+    }
+}
+
+@media (max-width: 720px) {
+    .material-page {
+        padding-top: 1.2rem;
+    }
+
+    .material-title {
+        font-size: 1.7rem;
+    }
+
+    .material-viewer__pages {
+        gap: 0.7rem;
+    }
+
+    .material-page-frame {
+        border-radius: 0.5rem;
+    }
+
+    .material-counter {
+        right: 0.8rem;
+        bottom: 4.6rem;
     }
 }
