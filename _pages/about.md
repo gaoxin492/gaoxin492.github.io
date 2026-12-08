@@ -15,24 +15,34 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
+<section class="hero" id="about" markdown="1">
+<div class="hero__text" markdown="1">
+<p class="hero__eyebrow">{{ site.author.bio }} <span aria-hidden="true">·</span> {{ site.author.location }}</p>
+<div class="hero__name" role="heading" aria-level="1">Xin Gao <span>Stella</span></div>
 
-<div style="font-size: 1.1em;" markdown="1">
 I'm a first-year CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research focuses on reasoning and post-training for language and multimodal models.
 
 Currently, I am particularly interested in reasoning beyond natural language. On the explicit, symbolic side, I study code generation, where models write programs whose execution or rendering provides verifiable signals for learning. On the implicit, latent side, I explore the internal representations of LLMs and VLMs, including their geometric structure, verifiability, and ability to model the 3D world. I also study looped models that perform latent reasoning by scaling computation iteratively along model depth.
-</div>
 
 {% include research-focus.html %}
 
-<div style="font-size: 1.1em;" markdown="1">
 I'm always open to discussions and potential collaborations. A full list of my publications is available on [Google Scholar](https://scholar.google.com/citations?user=1UKUQUEAAAAJ&hl=zh-CN).
 </div>
+<div class="hero__side">
+<div class="hero__photo"><img src="{{ site.author.avatar }}" alt="Portrait of {{ site.author.name }}"></div>
+<ul class="hero__links">
+  <li><a href="mailto:{{ site.author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+  <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><a href="{{ site.author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+</ul>
+</div>
+</section>
 
 <!-- <p style="font-size: 0.85em; font-style: italic; color: #888;">(Note: You might notice some early Medical AI publications on my Google Scholar. These stem from my first-year lab rotation exploring probabilistic modeling and uncertainty estimation. While I maintain close ties with my brilliant former colleagues, my research is now entirely focused on domain-agnostic multimodal systems.)</p> -->
 
 
-# 🔥 News
+# News
+{: #news}
 <div class="news-window" markdown="1">
 - *2026.10*: Released [AesCode](https://microsoft.github.io/AesCode/), our work on aesthetic code generation with decoupled cross-modal rewards.
 - *2026.05*: [BMC](https://arxiv.org/abs/2604.16565) accepted to **ICML 2026**.
@@ -48,13 +58,21 @@ I'm always open to discussions and potential collaborations. A full list of my p
 </div>
 <!-- Honored to collaborate with them on these promising projects. -->
 
-# 📝 Selected Publications
+# Selected Publications
+{: #publications}
 
 A selection of work that reflects my current focus. First-author and co-first-author papers are marked with a colored bar. <sup>#</sup> Equal contribution.
 
 <div class="pub-section">
 
-<section class="pub-group">
+<nav class="pub-nav" aria-label="Publication topics">
+  <a href="#pub-reasoning" target="_self"><span class="pub-nav__title">LLM/MLLM Reasoning and Post-Training</span><span class="pub-nav__count">6 papers <span aria-hidden="true">&darr;</span></span></a>
+  <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">4 papers <span aria-hidden="true">&darr;</span></span></a>
+  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">3 papers <span aria-hidden="true">&darr;</span></span></a>
+  <a href="#pub-agents" target="_self"><span class="pub-nav__title">Agents with Grounded Feedback</span><span class="pub-nav__count">2 papers <span aria-hidden="true">&darr;</span></span></a>
+</nav>
+
+<section class="pub-group" id="pub-reasoning">
 <h2>LLM/MLLM Reasoning and Post-Training</h2>
 <p class="pub-group-desc">Training language and multimodal models with rewards, verification, and distillation, including generating visual content as code.</p>
 <ul class="pub-list">
@@ -122,7 +140,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 </ul>
 </section>
 
-<section class="pub-group">
+<section class="pub-group" id="pub-multimodal">
 <h2>Multimodal Representation and Generation</h2>
 <p class="pub-group-desc">Visual tokenizers, latent representations, diffusion models, and 3D reconstruction.</p>
 <ul class="pub-list">
@@ -165,7 +183,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 </ul>
 </section>
 
-<section class="pub-group">
+<section class="pub-group" id="pub-benchmarks">
 <h2>Benchmarks and Evaluation</h2>
 <p class="pub-group-desc">Benchmarks for multimodal perception, visual content generation, and the safety of model reasoning.</p>
 <ul class="pub-list">
@@ -199,7 +217,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 </ul>
 </section>
 
-<section class="pub-group">
+<section class="pub-group" id="pub-agents">
 <h2>Agents with Grounded Feedback</h2>
 <p class="pub-group-desc">Collaborative work on agentic systems that refine their output from rendered results and human feedback.</p>
 <ul class="pub-list">
@@ -226,15 +244,18 @@ A selection of work that reflects my current focus. First-author and co-first-au
 
 </div>
 
-# 👨‍💼 Academic Service
+# Academic Service
+{: #service}
 - Conference Reviewer: NeurIPS 2025, 2026; ICLR 2026, 2027; ICML 2026 (Silver Reviewer); AAAI 2027
 
-# 💻 Internships
+# Internships
+{: #internships}
 - *2026.02 - 2026.09*, [Microsoft Research Asia](https://www.microsoft.com/en-us/research/), Beijing, China.
 - *2025.05 - 2025.12*, [Shanghai AIlab](https://www.shlab.org.cn/), Shanghai, China.
 
 
-# 📚 Learning Materials
+# Learning Materials
+{: #materials}
 
 😁 If you want the following material without watermarks, please contact me using the email address and specify your intended use.  
 
