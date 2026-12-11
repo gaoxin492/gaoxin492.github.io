@@ -67,7 +67,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <nav class="pub-nav" aria-label="Publication topics">
   <a href="#pub-reasoning" target="_self"><span class="pub-nav__title">LLM/MLLM Reasoning and Post-Training</span><span class="pub-nav__count">6 papers</span></a>
   <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">5 papers</span></a>
-  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">3 papers</span></a>
+  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">4 papers</span></a>
   <a href="#pub-agents" target="_self"><span class="pub-nav__title">Agents with Grounded Feedback</span><span class="pub-nav__count">2 papers</span></a>
 </nav>
 
@@ -216,6 +216,15 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-authors">Yan Li, Zezi Zeng, Ziwei Zhou, <strong>Xin Gao</strong>, Muzhao Tian, Yifan Yang, Mingxi Cheng, Qi Dai, Yuqing Yang, Lili Qiu, Zhendong Wang, Zhengyuan Yang, Xue Yang, Lijuan Wang, Ji Li, Chong Luo</div>
   <p class="pub-summary">Benchmarks visual content generation on slides, charts, webpages, posters, and scientific figures, covering text rendering, layout control, attribute binding, and knowledge-based reasoning.</p>
   <div class="pub-links"><a href="https://arxiv.org/abs/2603.25732">Paper</a><a href="https://aka.ms/BizGenEval">Project page</a><a href="https://github.com/microsoft/BizGenEval">Code</a></div>
+  </div>
+</li>
+<li class="pub-item">
+  <a class="pub-thumb" href="images/2025_09_Loong/Loong.png" aria-label="View the Loong figure"><img src="images/2025_09_Loong/Loong.png" alt="Loong overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">NeurIPS 2025 Workshop</span><a class="pub-title" href="https://arxiv.org/abs/2509.03059">Loong: Synthesize Long Chain-of-Thoughts at Scale through Verifiers</a></div>
+  <div class="pub-authors">Xingyue Huang, Rishabh, Gregor Franke, Ziyi Yang, Jiamu Bai, Weijie Bai, Jinhe Bi, Zifeng Ding, Yiqun Duan, Chengyu Fan, Wendong Fan, <strong>Xin Gao</strong> et al.</div>
+  <p class="pub-summary">An open-source framework that pairs verifiers with a modular generator to synthesize verifiable chain-of-thought data at scale across domains.</p>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2509.03059">Paper</a><a href="https://github.com/camel-ai/loong">Code</a><a class="pub-badge" href="https://github.com/camel-ai/loong"><img src="https://img.shields.io/github/stars/camel-ai/loong?style=social" alt="GitHub stars"></a></div>
   </div>
 </li>
 <li class="pub-item pub-lead">
