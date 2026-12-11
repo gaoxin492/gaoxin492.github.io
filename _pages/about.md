@@ -102,7 +102,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-head"><span class="pub-venue">ICML 2026</span><a class="pub-title" href="https://arxiv.org/abs/2604.16565">Reasoning on the Manifold: Bidirectional Consistency for Self-Verification in Diffusion Language Models</a></div>
   <div class="pub-authors">Jiaoyang Ruan<sup>#</sup>, <strong>Xin Gao</strong><sup>#</sup>, Yinda Chen, Hengyu Zeng, Liang Du, Guanghao Li, Jie Fu, Jian Pu</div>
   <p class="pub-summary">Frames verifiable reasoning trajectories in diffusion language models as stable paths on a high-density manifold, which gives an unsupervised signal for self-verification.</p>
-  <div class="pub-links"><a href="https://arxiv.org/abs/2604.16565">Paper</a></div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2604.16565">Paper</a><a href="https://github.com/Ruanjiaoyang/bmc-dllm">Code</a></div>
   </div>
 </li>
 <li class="pub-item">
