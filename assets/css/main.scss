@@ -400,20 +400,28 @@ $scroll_offset : 2em;
 
     // With the script running: first-author papers by default, one topic on demand
     &.pub-section--filtered[data-view="lead"] {
-        .pub-group {
-            margin: 0;
-        }
-
         .pub-group h2,
         .pub-group-desc,
-        .pub-group--no-lead,
-        .pub-item:not(.pub-lead) {
+        .pub-item:not(.pub-default) {
             display: none;
         }
 
-        .pub-group:last-of-type,
-        .pub-group:not(.pub-group--no-lead) {
-            margin-bottom: 0;
+        // One flat list across topics; each first-author entry carries its
+        // position as an inline `order`, set by hand in about.md
+        display: flex;
+        flex-direction: column;
+
+        .pub-nav {
+            order: -2;
+        }
+
+        .pub-view {
+            order: -1;
+        }
+
+        .pub-group,
+        .pub-list {
+            display: contents;
         }
     }
 

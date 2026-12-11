@@ -80,7 +80,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <h2>LLM/MLLM Reasoning and Post-Training</h2>
 <p class="pub-group-desc">Training language and multimodal models with rewards, verification, and distillation, including generating visual content as code.</p>
 <ul class="pub-list">
-<li class="pub-item pub-lead pub-featured">
+<li class="pub-item pub-lead pub-featured pub-default" style="order: 1">
   <a class="pub-thumb" href="images/2026_10_AesCode/overview.png" aria-label="View the AesCode figure"><img src="images/2026_10_AesCode/overview.png" alt="AesCode overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2610.18860">AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards</a></div>
@@ -96,7 +96,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
     <a class="pub-gallery-more" href="https://microsoft.github.io/AesCode/"><span>Explore more</span><span class="pub-gallery-arrow" aria-hidden="true">&rarr;</span></a>
   </div>
 </li>
-<li class="pub-item pub-lead">
+<li class="pub-item pub-lead pub-default" style="order: 2">
   <a class="pub-thumb" href="images/2026_05_BMC/BMC.png" aria-label="View the Reasoning on the Manifold figure"><img src="images/2026_05_BMC/BMC.png" alt="Reasoning on the Manifold overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue">ICML 2026</span><a class="pub-title" href="https://arxiv.org/abs/2604.16565">Reasoning on the Manifold: Bidirectional Consistency for Self-Verification in Diffusion Language Models</a></div>
@@ -148,7 +148,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <h2>Multimodal Representation and Generation</h2>
 <p class="pub-group-desc">Visual tokenizers, latent representations, diffusion models, and 3D reconstruction.</p>
 <ul class="pub-list">
-<li class="pub-item pub-lead">
+<li class="pub-item pub-lead pub-default" style="order: 4">
   <a class="pub-thumb" href="images/2026_02_MacTok/mactok.png" aria-label="View the MacTok figure"><img src="images/2026_02_MacTok/mactok.png" alt="MacTok overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue pub-venue-hl">CVPR 2026 · Highlight</span><a class="pub-title" href="https://cvpr.thecvf.com/virtual/2026/poster/36668">MacTok: Robust Continuous Tokenization for Image Generation</a></div>
@@ -157,7 +157,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-links"><a href="https://arxiv.org/abs/2603.29634">Paper</a><a href="https://github.com/alienflm/MacTok">Code</a></div>
   </div>
 </li>
-<li class="pub-item pub-lead">
+<li class="pub-item pub-lead pub-default" style="order: 5">
   <a class="pub-thumb" href="images/2025_01_MVP/MVP_Pipeline.png" aria-label="View the MVP figure"><img src="images/2025_01_MVP/MVP_Pipeline.png" alt="MVP overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue">ICLR 2025</span><a class="pub-title" href="https://openreview.net/pdf?id=s4MwstmB8o">MVP: Deep Incomplete Multi-view Learning via Cyclic Permutation of VAEs</a></div>
@@ -166,7 +166,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-links"><a href="https://openreview.net/pdf?id=s4MwstmB8o">Paper</a><a href="https://github.com/gaoxin492/MVP">Code</a></div>
   </div>
 </li>
-<li class="pub-item pub-lead">
+<li class="pub-item pub-lead pub-default" style="order: 3">
   <a class="pub-thumb" href="images/2025_09_GOOD/GOOD.png" aria-label="View the GOOD figure"><img src="images/2025_09_GOOD/GOOD.png" alt="GOOD overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue">NeurIPS 2025</span><a class="pub-title" href="https://arxiv.org/abs/2510.17131">GOOD: Training-Free Guided Diffusion Sampling for Out-of-Distribution Detection</a></div>

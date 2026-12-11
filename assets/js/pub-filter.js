@@ -10,13 +10,6 @@
   var reset = root.querySelector('.pub-view__reset');
   if (!cards.length || !groups.length || !bar) return;
 
-  var leadCount = root.querySelectorAll('.pub-item.pub-lead').length;
-  var total = root.querySelectorAll('.pub-item').length;
-
-  groups.forEach(function (group) {
-    if (!group.querySelector('.pub-item.pub-lead')) group.classList.add('pub-group--no-lead');
-  });
-
   function show(view) {
     var topic = view !== 'lead';
     root.setAttribute('data-view', topic ? 'topic' : 'lead');
@@ -31,7 +24,7 @@
     reset.hidden = !topic;
     label.textContent = topic
       ? ''
-      : 'First-author and co-first-author papers · ' + leadCount + ' of ' + total;
+      : 'First-author and co-first-author papers';
     label.hidden = topic;
   }
 
