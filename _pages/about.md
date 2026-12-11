@@ -66,7 +66,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 
 <nav class="pub-nav" aria-label="Publication topics">
   <a href="#pub-reasoning" target="_self"><span class="pub-nav__title">LLM/MLLM Reasoning and Post-Training</span><span class="pub-nav__count">6 papers</span></a>
-  <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">4 papers</span></a>
+  <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">5 papers</span></a>
   <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">3 papers</span></a>
   <a href="#pub-agents" target="_self"><span class="pub-nav__title">Agents with Grounded Feedback</span><span class="pub-nav__count">2 papers</span></a>
 </nav>
@@ -148,6 +148,15 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <h2>Multimodal Representation and Generation</h2>
 <p class="pub-group-desc">Visual tokenizers, latent representations, diffusion models, and 3D reconstruction.</p>
 <ul class="pub-list">
+<li class="pub-item pub-lead pub-default" style="order: 3">
+  <a class="pub-thumb" href="images/2026_12_APJEPA/fig1.png" aria-label="View the AP-JEPA figure"><img src="images/2026_12_APJEPA/fig1.png" alt="AP-JEPA overview figure" loading="lazy"></a>
+  <div class="pub-body">
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><span class="pub-title">Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors</span></div>
+  <div class="pub-authors">Carmen Wang<sup>#</sup>, <strong>Xin Gao</strong><sup>#</sup></div>
+  <p class="pub-summary">Removes the rotational ambiguity of JEPA representations with a closed-form anisotropic predictor and a pairwise regularizer, so that each latent coordinate aligns with one physical factor.</p>
+  <div class="pub-links"><span class="pub-soon">arXiv coming next week</span></div>
+  </div>
+</li>
 <li class="pub-item pub-lead pub-default" style="order: 4">
   <a class="pub-thumb" href="images/2026_02_MacTok/mactok.png" aria-label="View the MacTok figure"><img src="images/2026_02_MacTok/mactok.png" alt="MacTok overview figure" loading="lazy"></a>
   <div class="pub-body">
@@ -157,7 +166,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-links"><a href="https://arxiv.org/abs/2603.29634">Paper</a><a href="https://github.com/alienflm/MacTok">Code</a></div>
   </div>
 </li>
-<li class="pub-item pub-lead pub-default" style="order: 5">
+<li class="pub-item pub-lead pub-default" style="order: 6">
   <a class="pub-thumb" href="images/2025_01_MVP/MVP_Pipeline.png" aria-label="View the MVP figure"><img src="images/2025_01_MVP/MVP_Pipeline.png" alt="MVP overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue">ICLR 2025</span><a class="pub-title" href="https://openreview.net/pdf?id=s4MwstmB8o">MVP: Deep Incomplete Multi-view Learning via Cyclic Permutation of VAEs</a></div>
@@ -166,7 +175,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-links"><a href="https://openreview.net/pdf?id=s4MwstmB8o">Paper</a><a href="https://github.com/gaoxin492/MVP">Code</a></div>
   </div>
 </li>
-<li class="pub-item pub-lead pub-default" style="order: 3">
+<li class="pub-item pub-lead pub-default" style="order: 5">
   <a class="pub-thumb" href="images/2025_09_GOOD/GOOD.png" aria-label="View the GOOD figure"><img src="images/2025_09_GOOD/GOOD.png" alt="GOOD overview figure" loading="lazy"></a>
   <div class="pub-body">
   <div class="pub-head"><span class="pub-venue">NeurIPS 2025</span><a class="pub-title" href="https://arxiv.org/abs/2510.17131">GOOD: Training-Free Guided Diffusion Sampling for Out-of-Distribution Detection</a></div>

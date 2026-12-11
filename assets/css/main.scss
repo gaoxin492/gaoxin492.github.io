@@ -648,6 +648,18 @@ $scroll_offset : 2em;
         color: #fff;
     }
 
+    // Title of a paper that has no public link yet
+    span.pub-title {
+        color: #24262b;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    .pub-soon {
+        color: #8a8a94;
+        font-style: italic;
+    }
+
     a.pub-title {
         border-bottom: 0;
         color: #24262b;
