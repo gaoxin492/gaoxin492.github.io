@@ -60,16 +60,21 @@ I'm always open to discussions and potential collaborations.
 # Selected Publications
 {: #publications}
 
-A selection of work that reflects my current focus. First-author and co-first-author papers are marked with a colored bar. <sup>#</sup> Equal contribution.
+A selection of work that reflects my current focus. First-author and co-first-author papers are shown first. Pick a topic to see every paper in it. <sup>#</sup> Equal contribution.
 
 <div class="pub-section">
 
 <nav class="pub-nav" aria-label="Publication topics">
-  <a href="#pub-reasoning" target="_self"><span class="pub-nav__title">LLM/MLLM Reasoning and Post-Training</span><span class="pub-nav__count">6 papers <span aria-hidden="true">&darr;</span></span></a>
-  <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">4 papers <span aria-hidden="true">&darr;</span></span></a>
-  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">3 papers <span aria-hidden="true">&darr;</span></span></a>
-  <a href="#pub-agents" target="_self"><span class="pub-nav__title">Agents with Grounded Feedback</span><span class="pub-nav__count">2 papers <span aria-hidden="true">&darr;</span></span></a>
+  <a href="#pub-reasoning" target="_self"><span class="pub-nav__title">LLM/MLLM Reasoning and Post-Training</span><span class="pub-nav__count">6 papers</span></a>
+  <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">4 papers</span></a>
+  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">3 papers</span></a>
+  <a href="#pub-agents" target="_self"><span class="pub-nav__title">Agents with Grounded Feedback</span><span class="pub-nav__count">2 papers</span></a>
 </nav>
+
+<div class="pub-view" hidden>
+  <span class="pub-view__label"></span>
+  <button class="pub-view__reset" type="button" hidden>&larr; First-author papers</button>
+</div>
 
 <section class="pub-group" id="pub-reasoning">
 <h2>LLM/MLLM Reasoning and Post-Training</h2>
@@ -242,6 +247,8 @@ A selection of work that reflects my current focus. First-author and co-first-au
 </section>
 
 </div>
+
+<script src="{{ '/assets/js/pub-filter.js' | relative_url }}" defer></script>
 
 # Academic Service
 {: #service}

@@ -367,6 +367,64 @@ $scroll_offset : 2em;
         margin: 0 0 2rem;
     }
 
+    .pub-nav a.is-active {
+        border-color: transparent;
+        background: linear-gradient(135deg, rgba(169, 200, 255, 0.5), rgba(247, 182, 216, 0.5));
+        box-shadow: $soft-shadow;
+    }
+
+    // Row under the topic cards: says what is listed, or offers the way back
+    .pub-view {
+        display: flex;
+        align-items: center;
+        min-height: 1.6rem;
+        margin: -1rem 0 0.8rem;
+        color: #73737d;
+        font-size: 0.82rem;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+    }
+
+    .pub-view__reset {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: $accent-blue;
+        font: inherit;
+        cursor: pointer;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    // With the script running: first-author papers by default, one topic on demand
+    &.pub-section--filtered[data-view="lead"] {
+        .pub-group {
+            margin: 0;
+        }
+
+        .pub-group h2,
+        .pub-group-desc,
+        .pub-group--no-lead,
+        .pub-item:not(.pub-lead) {
+            display: none;
+        }
+
+        .pub-group:last-of-type,
+        .pub-group:not(.pub-group--no-lead) {
+            margin-bottom: 0;
+        }
+    }
+
+    &.pub-section--filtered[data-view="topic"] .pub-group:not(.is-active) {
+        display: none;
+    }
+
+    &.pub-section--filtered {
+        margin-bottom: 2rem;
+    }
+
     .pub-group h2 {
         margin: 0 0 0.25rem;
         padding: 0;

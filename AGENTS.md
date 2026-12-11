@@ -19,7 +19,7 @@
 
 - 主页不等于 Google Scholar。Selected Publications 只放能串起主线的工作，完整列表指向 Google Scholar。
 - 按主题分组，目前四组，顺序固定：LLM/MLLM Reasoning and Post-Training、Multimodal Representation and Generation、Benchmarks and Evaluation、Agents with Grounded Feedback。第一组的名字要保持宽泛，不要缩窄成 code generation。新论文先判断属于哪一组，放不进去的默认不上主页。
-- 论文区顶部有四个分组导览卡片，点击跳到对应分组，显示每组篇数。增删分组或论文时同步更新。
+- 论文区默认只列出一作和共一论文（带 `pub-lead` 的条目，按分组顺序平铺，不显示分组标题）。顶部有四个分组卡片，显示每组篇数，点击后只显示该分组的全部论文，再点一次或点 "First-author papers" 回到默认视图。这由 `assets/js/pub-filter.js` 控制，论文在 `_pages/about.md` 里仍按四个分组写一份，不要复制条目；没有脚本时退回为四组全部展开。增删分组或论文时同步更新卡片篇数。
 - 每篇使用紧凑条目：左侧一张小缩略图，右侧是会议徽章、标题、作者、一句话贡献、链接。不放大图和标签。新论文的配图放在 images 下按日期和名称建的文件夹里，宽度控制在 1000px 以内。一作和共一用左侧色条标记，组内排在最前面；其余默认按本人的作者位次排序，位次越靠前越靠上。用户手动指定过的顺序优先，不要自动改回。
 - 代表作（目前只有 AesCode）可以在条目下方加一排生成结果图作为 Featured 条目，全页最多一到两篇，其余保持紧凑。不放视频。
 - 配色沿用主页的粉蓝渐变，这是个人风格。徽章、色条等强调元素用 $pastel-blue 到 $pastel-pink 的渐变，不引入其他主色。
