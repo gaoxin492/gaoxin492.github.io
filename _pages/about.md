@@ -151,10 +151,10 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <li class="pub-item pub-lead pub-default" style="order: 3">
   <a class="pub-thumb" href="images/2026_12_APJEPA/fig1.png" aria-label="View the AP-JEPA figure"><img src="images/2026_12_APJEPA/fig1.png" alt="AP-JEPA overview figure" loading="lazy"></a>
   <div class="pub-body">
-  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><span class="pub-title">Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors</span></div>
+  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2612.24874">Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors</a></div>
   <div class="pub-authors">Carmen Wang<sup>#</sup>, <strong>Xin Gao</strong><sup>#</sup></div>
   <p class="pub-summary">Removes the rotational ambiguity of JEPA representations with a closed-form anisotropic predictor and a pairwise regularizer, so that each latent coordinate aligns with one physical factor.</p>
-  <div class="pub-links"><span class="pub-soon">arXiv coming next week</span></div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2612.24874">Paper</a></div>
   </div>
 </li>
 <li class="pub-item pub-lead pub-default" style="order: 4">
