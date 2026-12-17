@@ -45,6 +45,7 @@ I'm always open to discussions and potential collaborations.
 # News
 {: #news}
 <div class="news-window" markdown="1">
+- *2026.12*: [AesCode](https://microsoft.github.io/AesCode/) accepted to **ICLR 2027**. See you in San Francisco next April!
 - *2026.12*: I'll be at **NeurIPS 2026** in Atlanta from December 8 to 12. Happy to meet for a coffee chat.
 - *2026.10*: Released [AesCode](https://microsoft.github.io/AesCode/), our work on aesthetic code generation with decoupled cross-modal rewards.
 - *2026.05*: [BMC](https://arxiv.org/abs/2604.16565) accepted to **ICML 2026**.
@@ -85,7 +86,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <li class="pub-item pub-lead pub-featured pub-default" style="order: 1">
   <a class="pub-thumb" href="images/2026_10_AesCode/overview.png" aria-label="View the AesCode figure"><img src="images/2026_10_AesCode/overview.png" alt="AesCode overview figure" loading="lazy"></a>
   <div class="pub-body">
-  <div class="pub-head"><span class="pub-venue">Preprint 2026</span><a class="pub-title" href="https://arxiv.org/abs/2610.18860">AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards</a></div>
+  <div class="pub-head"><span class="pub-venue">ICLR 2027</span><a class="pub-title" href="https://arxiv.org/abs/2610.18860">AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards</a></div>
   <div class="pub-authors"><strong>Xin Gao</strong>, Yifan Yang, Xin Li, Pan Wang, Yan Li, Muzhao Tian, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Leandros Tassiulas, Rex Ying, Ji Li, Chong Luo</div>
   <p class="pub-summary">Trains models to generate editable visual artifacts as code, using design-graph supervision and decoupled cross-modal rewards to learn aesthetics from images while preserving prompt-specified content.</p>
   <div class="pub-links"><a href="https://arxiv.org/abs/2610.18860">Paper</a><a href="https://microsoft.github.io/AesCode/">Project page</a><a href="https://github.com/microsoft/AesCode">Code</a><a class="pub-badge" href="https://github.com/microsoft/AesCode"><img src="https://img.shields.io/github/stars/microsoft/AesCode?style=social" alt="GitHub stars"></a></div>
