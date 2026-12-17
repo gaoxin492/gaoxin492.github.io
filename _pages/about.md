@@ -20,7 +20,7 @@ redirect_from:
 <p class="hero__eyebrow">{{ site.author.bio }} <span aria-hidden="true">·</span> {{ site.author.location }}</p>
 <div class="hero__name" role="heading" aria-level="1">Xin Gao <span>Stella</span></div>
 
-I'm a first-year CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research interests fall into two parts.
+I'm a CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research interests fall into two parts.
 
 The first is **reasoning and post-training for LLMs and VLMs**. I study how models learn to reason from verifiable signals such as rewards and self-verification, with code generation as a recent example.
 
