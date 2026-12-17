@@ -22,19 +22,20 @@ redirect_from:
 
 I'm a CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research interests fall into two parts.
 
-The first is **reasoning and post-training for LLMs and VLMs**. I study how models learn to reason from verifiable signals such as rewards and self-verification, with code generation as a recent example.
+The first is **reasoning and post-training for LLMs and VLMs**. I care about the reasoning trajectory itself, not only the final answer: the path a model takes and the properties of that path. I want to understand what post-training actually changes in these trajectories. I am especially interested in open-ended questions, where no single answer is correct and good reasoning is harder to define and to reward.
 
-The second is **multimodal representation learning**. I study how models encode images and the physical world in latent space, including visual tokenizers and world models.
+The second is **multimodal representation learning**. I think what a model can reason about is bounded by what its representations make explicit. A good latent space should be compact enough to generate from, and structured enough that its coordinates correspond to real factors of the world, such as geometry and dynamics. I am interested in how this structure emerges, how to verify it, and how to shape it during training.
 
 I'm always open to discussions and potential collaborations.
-</div>
-<div class="hero__side">
-<div class="hero__photo"><img src="{{ site.author.avatar }}" alt="Portrait of {{ site.author.name }}"></div>
+
 <ul class="hero__links">
   <li><a class="hero__link hero__link--email" href="mailto:{{ site.author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i><span>Email</span></a></li>
   <li><a class="hero__link hero__link--github" href="https://github.com/{{ site.author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
   <li><a class="hero__link hero__link--scholar" href="{{ site.author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i><span>Google Scholar</span></a></li>
 </ul>
+</div>
+<div class="hero__side">
+<div class="hero__photo"><img src="{{ site.author.avatar }}" alt="Portrait of {{ site.author.name }}"></div>
 </div>
 </section>
 

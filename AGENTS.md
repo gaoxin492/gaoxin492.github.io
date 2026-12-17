@@ -3,9 +3,10 @@
 ## Stable research identity
 
 - Homepage Research Statement 应该相对稳定。当前定位（2026-12-17 用户要求改写）：研究兴趣分成两部分，并列写，各用一两句简单描述，不要写复杂。
-  - **第一部分**：reasoning and post-training for LLMs and VLMs。模型如何从可验证的信号（reward、self-verification）中学会推理，code generation 是近期的例子。不要把 focus 写成 code generation，那样太窄。
+  - **第一部分**：reasoning and post-training for LLMs and VLMs。用户关心的是 reasoning trajectory 本身（轨迹和它的性质），以及 post-training 给这些轨迹带来了什么，尤其是在 open-ended question 上（2026-12-17 用户口述）。不要写成 "可验证的训练信号" 或 code generation，用户说那样不准确。
   - **第二部分**：multimodal representation learning。模型如何在 latent space 里表示图像和物理世界，包括 visual tokenizer 和 world model。
   - 不再使用 "reasoning beyond natural language" 以及 explicit / implicit side 的写法，用户明确要求去掉。
+  - 这两段写的是用户对两个方向的思考和看法，不是论文介绍。不要在这两段里点名自己的论文，也不要写成一句空泛的方向描述。用户在 2026-12-17 先后否定了这两种写法。
   - 两个 topic 的名字（reasoning and post-training for LLMs and VLMs、multimodal representation learning）在正文里加粗，用户要求的。
   - 这一段的英文草稿由助手起草，用户可能再润色。之后只在用户要求时修改，不要顺手改写措辞。
   - Agent 是合作方向，目前不写进自我介绍，只在论文分组里体现。
@@ -36,7 +37,7 @@
 - 每次改完版式都要自己逐屏看真实渲染效果（大屏约 2000px、笔记本约 1440px、手机），检查大块空白、左右和上下是否对齐、是否有多余的线条或重复内容，修完再交给用户看。Hero 左右两栏垂直居中对齐（自我介绍变短后改的），两栏上下留白应大致相等，导航文字的右边缘和内容列对齐。
 - 文案使用自然、直接的句子，避免频繁使用破折号；优先用句号分句。
 - News 保持简洁，论文和代码资源集中放在 Selected Publications；未确认录用的论文标为 Preprint；有公开 GitHub 仓库的论文都放 Code 链接；Stars 徽章只给 100 星以上的仓库，低于 100 的只留 Code 链接。
-- 页面使用自己的单栏布局（`_layouts/default.html`、`_includes/masthead.html`、`_sass/_hero-layout.scss`），不再用主题的左侧栏。顶部是吸顶导航，首屏是 Hero：名字、自我介绍、关键词、链接在左，照片在右，Email、GitHub、Google Scholar 是照片下方竖排的三个小巧的浅色圆角条（淡蓝、淡紫、淡粉），只有图标和名称，不要做成大色块。Google Scholar 只在这里出现一次，自我介绍的文字里不再重复。Hero 的行距和段距要保持紧凑，避免首屏右下方出现大块空白。名字写作 Xin Gao 加斜体的英文名 Stella，不放中文名。章节标题是衬线字体加一条向右延伸的粉蓝渐变线，不带 emoji。不要改回"左边头像加联系方式、右边正文"的标准模板结构。
+- 页面使用自己的单栏布局（`_layouts/default.html`、`_includes/masthead.html`、`_sass/_hero-layout.scss`），不再用主题的左侧栏。顶部是吸顶导航，首屏是 Hero（2026-12-17 按用户要求重做，去掉所有色块）：左栏是名字、自我介绍，下面一条细线，细线下是一行 Email、GitHub、Google Scholar 文字链接（灰色小图标加文字，悬停时出现粉蓝渐变下划线）；右栏只有一张 4:5 的照片，小圆角、细边、柔和阴影。照片后面不要放渐变色块，链接不要做成有底色的圆角条或按钮，用户觉得那样像 PPT、不高级。手机上照片缩成小方图放在名字右侧。Google Scholar 只在这里出现一次，自我介绍的文字里不再重复。Hero 的行距和段距要保持紧凑。名字写作 Xin Gao 加斜体的英文名 Stella，不放中文名。章节标题是衬线字体加一条向右延伸的粉蓝渐变线，不带 emoji。不要改回"左边头像加联系方式、右边正文"的标准模板结构。
 - 页面尺寸全部用 rem。`_sass/_hero-layout.scss` 开头按屏幕宽度设置根字号（手机 15px，逐级放大到 1900px 以上的 20px），内容列最宽 58rem。想整体放大或缩小时改这几个断点的数值，不要逐个元素改字号。
 - Learning Materials 的每份资料默认折叠，只显示编号和标题，点击展开。
 - 每份资料的子页面用 `_layouts/material.html`：顶部是返回链接、类型和日期、标题、简介，下面用 `assets/js/material-viewer.js` 把 PDF 逐页竖排显示（滚动到附近才渲染）。新增资料时把 PDF 放进 `pdfs/`，在 `_pages/` 加一个只有 front matter（title、permalink、pdf、kind、date_label）和一段简介的文件，再在主页 Learning Materials 里加一个折叠条目，最新的排最前并重新编号。PPT 需要先导出成 PDF。
