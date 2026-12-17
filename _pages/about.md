@@ -20,9 +20,11 @@ redirect_from:
 <p class="hero__eyebrow">{{ site.author.bio }} <span aria-hidden="true">·</span> {{ site.author.location }}</p>
 <div class="hero__name" role="heading" aria-level="1">Xin Gao <span>Stella</span></div>
 
-I'm a first-year CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research focuses on reasoning and post-training for language and multimodal models.
+I'm a first-year CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research interests fall into two parts.
 
-Currently, I am particularly interested in reasoning beyond natural language. On the explicit, symbolic side, I study code generation, where models write programs whose execution or rendering provides verifiable signals for learning. On the implicit, latent side, I explore the internal representations of LLMs and VLMs, including their geometric structure, verifiability, and ability to model the 3D world. I also study looped models that perform latent reasoning by scaling computation iteratively along model depth.
+The first is **reasoning and post-training for LLMs and VLMs**. I study how models learn to reason from verifiable signals such as rewards and self-verification, with code generation as a recent example.
+
+The second is **multimodal representation learning**. I study how models encode images and the physical world in latent space, including visual tokenizers and world models.
 
 I'm always open to discussions and potential collaborations.
 </div>
@@ -67,8 +69,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 <nav class="pub-nav" aria-label="Publication topics">
   <a href="#pub-reasoning" target="_self"><span class="pub-nav__title">LLM/MLLM Reasoning and Post-Training</span><span class="pub-nav__count">6 papers</span></a>
   <a href="#pub-multimodal" target="_self"><span class="pub-nav__title">Multimodal Representation and Generation</span><span class="pub-nav__count">5 papers</span></a>
-  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">4 papers</span></a>
-  <a href="#pub-agents" target="_self"><span class="pub-nav__title">Agents with Grounded Feedback</span><span class="pub-nav__count">2 papers</span></a>
+  <a href="#pub-benchmarks" target="_self"><span class="pub-nav__title">Benchmarks and Evaluation</span><span class="pub-nav__count">6 papers</span></a>
 </nav>
 
 <div class="pub-view" hidden>
@@ -198,7 +199,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 
 <section class="pub-group" id="pub-benchmarks">
 <h2>Benchmarks and Evaluation</h2>
-<p class="pub-group-desc">Benchmarks for multimodal perception, visual content generation, and the safety of model reasoning.</p>
+<p class="pub-group-desc">Benchmarks for multimodal perception, visual content generation, and reasoning safety, together with collaborative work on agents that learn from rendered results and human feedback.</p>
 <ul class="pub-list">
 <li class="pub-item">
   <a class="pub-thumb" href="images/2025_10_MedQBench/framework.jpg" aria-label="View the MedQ-Bench figure"><img src="images/2025_10_MedQBench/framework.jpg" alt="MedQ-Bench overview figure" loading="lazy"></a>
@@ -236,13 +237,6 @@ A selection of work that reflects my current focus. First-author and co-first-au
   <div class="pub-links"><a href="https://arxiv.org/abs/2511.15169">Paper</a></div>
   </div>
 </li>
-</ul>
-</section>
-
-<section class="pub-group" id="pub-agents">
-<h2>Agents with Grounded Feedback</h2>
-<p class="pub-group-desc">Collaborative work on agentic systems that refine their output from rendered results and human feedback.</p>
-<ul class="pub-list">
 <li class="pub-item">
   <a class="pub-thumb" href="images/2026_08_ReDeck/fig1.png" aria-label="View the ReDeck figure"><img src="images/2026_08_ReDeck/fig1.png" alt="ReDeck overview figure" loading="lazy"></a>
   <div class="pub-body">
@@ -263,6 +257,7 @@ A selection of work that reflects my current focus. First-author and co-first-au
 </li>
 </ul>
 </section>
+
 
 </div>
 

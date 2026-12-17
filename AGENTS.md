@@ -2,14 +2,14 @@
 
 ## Stable research identity
 
-- Homepage Research Statement 应该相对稳定。当前定位分两层：
-  - **领域**：reasoning and post-training for language and multimodal models。不要把 focus 写成 code generation，那样太窄。
-  - **当前兴趣**：reasoning beyond natural language，分显式和隐式两侧来写，不写成并列的独立课题。
-    - 显式、symbolic 一侧：code generation。模型写程序，执行或渲染的结果提供可验证的学习信号。
-    - 隐式、latent 一侧：LLM 和 VLM 的内部表征，包括几何结构、可验证性和对 3D 世界的建模；以及 looped models，沿模型深度迭代地扩展计算来做 latent reasoning。
-  - 这一段文字由用户本人在 2026-12-07 润色定稿。之后只在用户要求时修改，不要顺手改写措辞。当前兴趣可以随研究进展更新，不算改动主线。
+- Homepage Research Statement 应该相对稳定。当前定位（2026-12-17 用户要求改写）：研究兴趣分成两部分，并列写，各用一两句简单描述，不要写复杂。
+  - **第一部分**：reasoning and post-training for LLMs and VLMs。模型如何从可验证的信号（reward、self-verification）中学会推理，code generation 是近期的例子。不要把 focus 写成 code generation，那样太窄。
+  - **第二部分**：multimodal representation learning。模型如何在 latent space 里表示图像和物理世界，包括 visual tokenizer 和 world model。
+  - 不再使用 "reasoning beyond natural language" 以及 explicit / implicit side 的写法，用户明确要求去掉。
+  - 两个 topic 的名字（reasoning and post-training for LLMs and VLMs、multimodal representation learning）在正文里加粗，用户要求的。
+  - 这一段的英文草稿由助手起草，用户可能再润色。之后只在用户要求时修改，不要顺手改写措辞。
   - Agent 是合作方向，目前不写进自我介绍，只在论文分组里体现。
-- 早期的视觉工作（tokenizer、latent representation、diffusion）是背景，放在论文区最后一组。
+- 视觉和表征方向的工作（tokenizer、latent representation、diffusion、JEPA world model）对应第二部分兴趣，不再只是背景。
 - 核心动机仍是构建更智能的模型，回答模型如何获得可泛化推理和行动能力。不要因为短期对某种技术产生兴趣，就反复改写研究身份，也不押注某种架构最终胜出。
 - 兴趣可以发散，但研究主线必须收敛。自己主导的一作工作应推进同一条清晰主线；合作工作可以探索其他有价值的方向。
 - 每篇论文的具体研究问题可以随着实验发现不断演化。主线稳定不等于提前固定未来论文的题目、方法或结论。
@@ -18,8 +18,8 @@
 ## Selected Publications
 
 - 主页不等于 Google Scholar。Selected Publications 只放能串起主线的工作，完整列表指向 Google Scholar。
-- 按主题分组，目前四组，顺序固定：LLM/MLLM Reasoning and Post-Training、Multimodal Representation and Generation、Benchmarks and Evaluation、Agents with Grounded Feedback。第一组的名字要保持宽泛，不要缩窄成 code generation。新论文先判断属于哪一组，放不进去的默认不上主页。
-- 论文区默认只列出用户选定的一作和共一论文（带 `pub-default` 的条目，平铺成一个列表，不显示分组标题，也不显示篇数统计）。这个列表的顺序由每个条目上的 `style="order: N"` 决定，是用户指定的：分成两部分，每部分内按时间从新到旧。第一部分是 AesCode、BMC；第二部分是 AP-JEPA、MacTok、GOOD、MVP（2026-12-11 用户指定，取代之前的相邻要求）。SafeRBench 是一作但用户决定不放进默认列表，只在 Benchmarks 分组里出现，仍带一作色条（`pub-lead`）。新增一作论文时先问用户是否进默认列表，进的话加 `pub-default` 和 order。顶部有四个分组卡片，显示每组篇数，点击后只显示该分组的全部论文，再点一次或点 "First-author papers" 回到默认视图。这由 `assets/js/pub-filter.js` 控制，论文在 `_pages/about.md` 里仍按四个分组写一份，一般不要复制条目；唯一的例外是 Loong，用户要求它同时出现在第一组和 Benchmarks 组（Benchmarks 组内顺序：MedQ-Bench、BizGenEval、Loong、SafeRBench），修改它时两处一起改；没有脚本时退回为四组全部展开。增删分组或论文时同步更新卡片篇数。
+- 按主题分组，目前三组，顺序固定：LLM/MLLM Reasoning and Post-Training、Multimodal Representation and Generation、Benchmarks and Evaluation。原来的 Agents with Grounded Feedback 在 2026-12-17 按用户要求并入 Benchmarks and Evaluation，ReDeck 和 EvalOpt 排在该组最后。第一组的名字要保持宽泛，不要缩窄成 code generation。新论文先判断属于哪一组，放不进去的默认不上主页。
+- 论文区默认只列出用户选定的一作和共一论文（带 `pub-default` 的条目，平铺成一个列表，不显示分组标题，也不显示篇数统计）。这个列表的顺序由每个条目上的 `style="order: N"` 决定，是用户指定的：分成两部分，每部分内按时间从新到旧。第一部分是 AesCode、BMC；第二部分是 AP-JEPA、MacTok、GOOD、MVP（2026-12-11 用户指定，取代之前的相邻要求）。SafeRBench 是一作但用户决定不放进默认列表，只在 Benchmarks 分组里出现，仍带一作色条（`pub-lead`）。新增一作论文时先问用户是否进默认列表，进的话加 `pub-default` 和 order。顶部有三个分组卡片，显示每组篇数，点击后只显示该分组的全部论文，再点一次或点 "First-author papers" 回到默认视图。这由 `assets/js/pub-filter.js` 控制，论文在 `_pages/about.md` 里仍按三个分组写一份，一般不要复制条目；唯一的例外是 Loong，用户要求它同时出现在第一组和 Benchmarks 组（Benchmarks 组内顺序：MedQ-Bench、BizGenEval、Loong、SafeRBench、ReDeck、EvalOpt），修改它时两处一起改；没有脚本时退回为三组全部展开。增删分组或论文时同步更新卡片篇数。
 - 每篇使用紧凑条目：左侧一张小缩略图，右侧是会议徽章、标题、作者、一句话贡献、链接。不放大图和标签。新论文的配图放在 images 下按日期和名称建的文件夹里，宽度控制在 1000px 以内。一作和共一用左侧色条标记，组内排在最前面；其余默认按本人的作者位次排序，位次越靠前越靠上。用户手动指定过的顺序优先，不要自动改回。
 - 还没有公开链接的论文（例如 arXiv 尚未挂出）：标题用 `span.pub-title` 不加链接，链接行写 `<span class="pub-soon">arXiv coming next week</span>` 这类说明，不把 PDF 放进仓库。挂出后换成正常的标题链接和 Paper 链接。AP-JEPA（与 Carmen Wang 共一）在 2026-12-15 挂出 arXiv 2612.24874 后已换成正常链接，目前没有论文处于这种状态。
 - 代表作（目前只有 AesCode）可以在条目下方加一排生成结果图作为 Featured 条目，全页最多一到两篇，其余保持紧凑。不放视频。
@@ -33,7 +33,7 @@
 - 一般论文、链接和版式更新不应顺带重写 Research Statement。
 - 论文标题、作者顺序、会议及 highlight 等信息应核对官方论文或项目资料；不虚构录用状态。
 - 自我介绍下方不放关键词标签或方向卡片，它们和介绍文字重复。标题和分组名使用完整的 and / or，不使用 &。
-- 每次改完版式都要自己逐屏看真实渲染效果（大屏约 2000px、笔记本约 1440px、手机），检查大块空白、左右和上下是否对齐、是否有多余的线条或重复内容，修完再交给用户看。Hero 左侧文字和右侧照片加链接的底部应基本齐平，导航文字的右边缘和内容列对齐。
+- 每次改完版式都要自己逐屏看真实渲染效果（大屏约 2000px、笔记本约 1440px、手机），检查大块空白、左右和上下是否对齐、是否有多余的线条或重复内容，修完再交给用户看。Hero 左右两栏垂直居中对齐（自我介绍变短后改的），两栏上下留白应大致相等，导航文字的右边缘和内容列对齐。
 - 文案使用自然、直接的句子，避免频繁使用破折号；优先用句号分句。
 - News 保持简洁，论文和代码资源集中放在 Selected Publications；未确认录用的论文标为 Preprint；有公开 GitHub 仓库的论文都放 Code 链接；Stars 徽章只给 100 星以上的仓库，低于 100 的只留 Code 链接。
 - 页面使用自己的单栏布局（`_layouts/default.html`、`_includes/masthead.html`、`_sass/_hero-layout.scss`），不再用主题的左侧栏。顶部是吸顶导航，首屏是 Hero：名字、自我介绍、关键词、链接在左，照片在右，Email、GitHub、Google Scholar 是照片下方竖排的三个小巧的浅色圆角条（淡蓝、淡紫、淡粉），只有图标和名称，不要做成大色块。Google Scholar 只在这里出现一次，自我介绍的文字里不再重复。Hero 的行距和段距要保持紧凑，避免首屏右下方出现大块空白。名字写作 Xin Gao 加斜体的英文名 Stella，不放中文名。章节标题是衬线字体加一条向右延伸的粉蓝渐变线，不带 emoji。不要改回"左边头像加联系方式、右边正文"的标准模板结构。

@@ -322,7 +322,7 @@ $scroll_offset : 2em;
     // Topic shortcuts above the list
     .pub-nav {
         display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 0.6rem;
         margin: 1.1rem 0 2rem;
 
@@ -358,8 +358,21 @@ $scroll_offset : 2em;
             font-weight: 600;
         }
 
+        // Three cards do not fill a two-column grid, so stack them as slim rows
         @media (max-width: 720px) {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: minmax(0, 1fr);
+            gap: 0.45rem;
+
+            a {
+                flex-direction: row;
+                align-items: center;
+                padding: 0.6rem 0.85rem;
+            }
+
+            .pub-nav__count {
+                flex: none;
+                white-space: nowrap;
+            }
         }
     }
 

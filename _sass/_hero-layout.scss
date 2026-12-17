@@ -128,7 +128,8 @@ body.hero-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 13rem;
     gap: 2.5rem;
-    align-items: start;
+    // Centered so that a short introduction sits level with the photo and links
+    align-items: center;
     padding: 2.6rem 0 0.5rem;
 
     // The theme adds clearfix pseudo-elements, which would take a grid cell
