@@ -20,11 +20,11 @@ redirect_from:
 <p class="hero__eyebrow">{{ site.author.bio }} <span aria-hidden="true">·</span> {{ site.author.location }}</p>
 <div class="hero__name" role="heading" aria-level="1">Xin Gao <span>Stella</span></div>
 
-I'm a CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca). My research interests fall into two parts.
+I'm a CS Ph.D. student at Yale University, advised by Prof. [Rex Ying](https://scholar.google.cat/citations?user=6fqNXooAAAAJ&hl=ca) and Prof. [Leandros Tassiulas](https://engineering.yale.edu/research-and-faculty/faculty-directory/leandros-tassiulas). My research interests fall into two parts.
 
 The first is **reasoning and post-training for LLMs and VLMs**. I care about the reasoning trajectory itself, not only the final answer: the path a model takes and the properties of that path. I want to understand what post-training actually changes in these trajectories. I am especially interested in open-ended questions, where no single answer is correct and good reasoning is harder to define and to reward.
 
-The second is **multimodal representation learning**. I think what a model can reason about is bounded by what its representations make explicit. A good latent space should be compact enough to generate from, and structured enough that its coordinates correspond to real factors of the world, such as geometry and dynamics. I am interested in how this structure emerges, how to verify it, and how to shape it during training.
+The second is **multimodal representation learning**. I think what a model can reason about is bounded by what its representations make explicit. A good latent space should be compact enough to generate from and structured enough that its coordinates match real factors of the world, such as geometry and dynamics. I am interested in how this structure emerges and how to verify and shape it in training.
 
 I'm always open to discussions and potential collaborations.
 

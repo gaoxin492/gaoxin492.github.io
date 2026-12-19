@@ -177,6 +177,11 @@ body.hero-layout {
     }
 }
 
+// Avoid a lone word on the last line of an introduction paragraph.
+.page__content .hero__text p {
+    text-wrap: pretty;
+}
+
 // Contact links: a quiet row of text links under the introduction, set off by
 // a hairline. No filled shapes.
 .page__content .hero__links {
